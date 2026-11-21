@@ -1,0 +1,3060 @@
+{
+  "pages": [
+    {
+      "exists": true,
+      "pageId": 24392,
+      "requested": "1,3-Butanediol",
+      "revisionId": 167976,
+      "timestamp": "2025-07-03T22:14:35Z",
+      "title": "1,3-Butanediol"
+    },
+    {
+      "exists": true,
+      "pageId": 8765,
+      "requested": "1,4-Butanediol",
+      "revisionId": 165585,
+      "timestamp": "2025-01-30T23:24:03Z",
+      "title": "1,4-Butanediol"
+    },
+    {
+      "exists": true,
+      "pageId": 17321,
+      "requested": "1B-LSD",
+      "revisionId": 156841,
+      "timestamp": "2023-04-15T22:48:03Z",
+      "title": "1B-LSD"
+    },
+    {
+      "exists": true,
+      "pageId": 13146,
+      "requested": "1P-ETH-LAD",
+      "revisionId": 146496,
+      "timestamp": "2021-05-29T16:28:40Z",
+      "title": "1P-ETH-LAD"
+    },
+    {
+      "exists": true,
+      "pageId": 9233,
+      "requested": "1P-LSD",
+      "revisionId": 161205,
+      "timestamp": "2024-05-10T09:41:11Z",
+      "title": "1P-LSD"
+    },
+    {
+      "exists": true,
+      "pageId": 19490,
+      "requested": "1V-LSD",
+      "revisionId": 167284,
+      "timestamp": "2025-06-05T00:59:35Z",
+      "title": "1V-LSD"
+    },
+    {
+      "exists": true,
+      "pageId": 19472,
+      "requested": "1cP-AL-LAD",
+      "revisionId": 163695,
+      "timestamp": "2024-08-31T18:08:52Z",
+      "title": "1cP-AL-LAD"
+    },
+    {
+      "exists": true,
+      "pageId": 17712,
+      "requested": "1cP-LSD",
+      "revisionId": 167214,
+      "timestamp": "2025-05-31T15:03:54Z",
+      "title": "1cP-LSD"
+    },
+    {
+      "exists": true,
+      "pageId": 19473,
+      "requested": "1cP-MiPLA",
+      "revisionId": 162908,
+      "timestamp": "2024-07-05T23:34:06Z",
+      "title": "1cP-MiPLA"
+    },
+    {
+      "exists": true,
+      "pageId": 19541,
+      "requested": "2,5-DMA",
+      "revisionId": 166915,
+      "timestamp": "2025-05-02T23:57:57Z",
+      "title": "2,5-DMA"
+    },
+    {
+      "exists": true,
+      "pageId": 9740,
+      "requested": "2-Aminoindane",
+      "revisionId": 160510,
+      "timestamp": "2024-04-21T23:42:38Z",
+      "title": "2-Aminoindane"
+    },
+    {
+      "exists": true,
+      "pageId": 12881,
+      "requested": "2-FA",
+      "revisionId": 168332,
+      "timestamp": "2025-07-21T21:01:34Z",
+      "title": "2-FA"
+    },
+    {
+      "exists": true,
+      "pageId": 16627,
+      "requested": "2-FEA",
+      "revisionId": 168336,
+      "timestamp": "2025-07-21T21:04:18Z",
+      "title": "2-FEA"
+    },
+    {
+      "exists": true,
+      "pageId": 7228,
+      "requested": "2-FMA",
+      "revisionId": 168333,
+      "timestamp": "2025-07-21T21:02:14Z",
+      "title": "2-FMA"
+    },
+    {
+      "exists": true,
+      "pageId": 11692,
+      "requested": "2-Fluorodeschloroketamine",
+      "revisionId": 169888,
+      "timestamp": "2025-11-29T10:03:23Z",
+      "title": "2-Fluorodeschloroketamine"
+    },
+    {
+      "exists": true,
+      "pageId": 14868,
+      "requested": "25B-NBOH",
+      "revisionId": 161982,
+      "timestamp": "2024-05-28T19:11:39Z",
+      "title": "25B-NBOH"
+    },
+    {
+      "exists": true,
+      "pageId": 71,
+      "requested": "25B-NBOMe",
+      "revisionId": 152678,
+      "timestamp": "2022-07-19T22:22:12Z",
+      "title": "25B-NBOMe"
+    },
+    {
+      "exists": true,
+      "pageId": 14882,
+      "requested": "25C-NBOH",
+      "revisionId": 152511,
+      "timestamp": "2022-06-30T07:18:16Z",
+      "title": "25C-NBOH"
+    },
+    {
+      "exists": true,
+      "pageId": 72,
+      "requested": "25C-NBOMe",
+      "revisionId": 160501,
+      "timestamp": "2024-04-21T23:35:58Z",
+      "title": "25C-NBOMe"
+    },
+    {
+      "exists": true,
+      "pageId": 9874,
+      "requested": "25D-NBOMe",
+      "revisionId": 152662,
+      "timestamp": "2022-07-19T19:48:16Z",
+      "title": "25D-NBOMe"
+    },
+    {
+      "exists": true,
+      "pageId": 19469,
+      "requested": "25E-NBOH",
+      "revisionId": 170136,
+      "timestamp": "2026-04-26T16:23:44Z",
+      "title": "25E-NBOH"
+    },
+    {
+      "exists": true,
+      "pageId": 11897,
+      "requested": "25I-NBOH",
+      "revisionId": 152665,
+      "timestamp": "2022-07-19T20:05:31Z",
+      "title": "25I-NBOH"
+    },
+    {
+      "exists": true,
+      "pageId": 32,
+      "requested": "25I-NBOMe",
+      "revisionId": 168164,
+      "timestamp": "2025-07-12T00:19:58Z",
+      "title": "25I-NBOMe"
+    },
+    {
+      "exists": true,
+      "pageId": 7388,
+      "requested": "25N-NBOMe",
+      "revisionId": 152670,
+      "timestamp": "2022-07-19T20:58:56Z",
+      "title": "25N-NBOMe"
+    },
+    {
+      "exists": true,
+      "pageId": 10748,
+      "requested": "25x-NBOH",
+      "revisionId": 154959,
+      "timestamp": "2023-01-15T23:34:28Z",
+      "title": "25x-NBOH"
+    },
+    {
+      "exists": true,
+      "pageId": 73,
+      "requested": "25x-NBOMe",
+      "revisionId": 162886,
+      "timestamp": "2024-07-04T14:47:58Z",
+      "title": "25x-NBOMe"
+    },
+    {
+      "exists": true,
+      "pageId": 28,
+      "requested": "2C-B",
+      "revisionId": 167108,
+      "timestamp": "2025-05-15T02:04:17Z",
+      "title": "2C-B"
+    },
+    {
+      "exists": true,
+      "pageId": 11659,
+      "requested": "2C-B-FLY",
+      "revisionId": 168330,
+      "timestamp": "2025-07-21T20:56:59Z",
+      "title": "2C-B-FLY"
+    },
+    {
+      "exists": true,
+      "pageId": 1265,
+      "requested": "2C-C",
+      "revisionId": 162150,
+      "timestamp": "2024-06-02T17:05:19Z",
+      "title": "2C-C"
+    },
+    {
+      "exists": true,
+      "pageId": 9878,
+      "requested": "2C-D",
+      "revisionId": 158898,
+      "timestamp": "2024-01-18T17:39:36Z",
+      "title": "2C-D"
+    },
+    {
+      "exists": true,
+      "pageId": 29,
+      "requested": "2C-E",
+      "revisionId": 162241,
+      "timestamp": "2024-06-06T11:50:17Z",
+      "title": "2C-E"
+    },
+    {
+      "exists": true,
+      "pageId": 12857,
+      "requested": "2C-H",
+      "revisionId": 162766,
+      "timestamp": "2024-07-01T17:31:32Z",
+      "title": "2C-H"
+    },
+    {
+      "exists": true,
+      "pageId": 1224,
+      "requested": "2C-I",
+      "revisionId": 162151,
+      "timestamp": "2024-06-02T17:06:16Z",
+      "title": "2C-I"
+    },
+    {
+      "exists": true,
+      "pageId": 30,
+      "requested": "2C-P",
+      "revisionId": 158897,
+      "timestamp": "2024-01-18T17:38:38Z",
+      "title": "2C-P"
+    },
+    {
+      "exists": true,
+      "pageId": 18649,
+      "requested": "2C-T",
+      "revisionId": 167941,
+      "timestamp": "2025-07-02T14:30:12Z",
+      "title": "2C-T"
+    },
+    {
+      "exists": true,
+      "pageId": 7415,
+      "requested": "2C-T-2",
+      "revisionId": 146539,
+      "timestamp": "2021-05-29T23:08:38Z",
+      "title": "2C-T-2"
+    },
+    {
+      "exists": true,
+      "pageId": 14969,
+      "requested": "2C-T-21",
+      "revisionId": 153183,
+      "timestamp": "2022-08-12T06:06:15Z",
+      "title": "2C-T-21"
+    },
+    {
+      "exists": true,
+      "pageId": 4399,
+      "requested": "2C-T-7",
+      "revisionId": 146540,
+      "timestamp": "2021-05-29T23:09:22Z",
+      "title": "2C-T-7"
+    },
+    {
+      "exists": true,
+      "pageId": 17168,
+      "requested": "2C-T-x",
+      "revisionId": 159288,
+      "timestamp": "2024-03-03T10:16:02Z",
+      "title": "2C-T-x"
+    },
+    {
+      "exists": true,
+      "pageId": 75,
+      "requested": "2C-x",
+      "revisionId": 164664,
+      "timestamp": "2024-11-01T12:20:13Z",
+      "title": "2C-x"
+    },
+    {
+      "exists": true,
+      "pageId": 8764,
+      "requested": "2M2B",
+      "revisionId": 167919,
+      "timestamp": "2025-07-02T14:17:40Z",
+      "title": "2M2B"
+    },
+    {
+      "exists": true,
+      "pageId": 12425,
+      "requested": "3,4-CTMP",
+      "revisionId": 162844,
+      "timestamp": "2024-07-02T22:53:34Z",
+      "title": "3,4-CTMP"
+    },
+    {
+      "exists": true,
+      "pageId": 19705,
+      "requested": "3-Cl-PCP",
+      "revisionId": 163688,
+      "timestamp": "2024-08-31T00:00:21Z",
+      "title": "3-Cl-PCP"
+    },
+    {
+      "exists": true,
+      "pageId": 13729,
+      "requested": "3-FA",
+      "revisionId": 168331,
+      "timestamp": "2025-07-21T21:01:03Z",
+      "title": "3-FA"
+    },
+    {
+      "exists": true,
+      "pageId": 13711,
+      "requested": "3-FEA",
+      "revisionId": 168335,
+      "timestamp": "2025-07-21T21:03:49Z",
+      "title": "3-FEA"
+    },
+    {
+      "exists": true,
+      "pageId": 14224,
+      "requested": "3-FMA",
+      "revisionId": 168334,
+      "timestamp": "2025-07-21T21:02:54Z",
+      "title": "3-FMA"
+    },
+    {
+      "exists": true,
+      "pageId": 8880,
+      "requested": "3-FPM",
+      "revisionId": 165030,
+      "timestamp": "2024-12-09T21:23:24Z",
+      "title": "3-FPM"
+    },
+    {
+      "exists": true,
+      "pageId": 13936,
+      "requested": "3-HO-PCE",
+      "revisionId": 162889,
+      "timestamp": "2024-07-04T14:56:13Z",
+      "title": "3-HO-PCE"
+    },
+    {
+      "exists": true,
+      "pageId": 14729,
+      "requested": "3-HO-PCP",
+      "revisionId": 170173,
+      "timestamp": "2026-06-07T17:20:06Z",
+      "title": "3-HO-PCP"
+    },
+    {
+      "exists": true,
+      "pageId": 11051,
+      "requested": "3-MMC",
+      "revisionId": 170108,
+      "timestamp": "2026-03-17T05:15:56Z",
+      "title": "3-MMC"
+    },
+    {
+      "exists": true,
+      "pageId": 12616,
+      "requested": "3-MeO-PCE",
+      "revisionId": 162847,
+      "timestamp": "2024-07-03T00:03:32Z",
+      "title": "3-MeO-PCE"
+    },
+    {
+      "exists": true,
+      "pageId": 9754,
+      "requested": "3-MeO-PCMo",
+      "revisionId": 162848,
+      "timestamp": "2024-07-03T00:09:28Z",
+      "title": "3-MeO-PCMo"
+    },
+    {
+      "exists": true,
+      "pageId": 10788,
+      "requested": "3-MeO-PCP",
+      "revisionId": 166927,
+      "timestamp": "2025-05-03T00:04:02Z",
+      "title": "3-MeO-PCP"
+    },
+    {
+      "exists": true,
+      "pageId": 14789,
+      "requested": "3C-E",
+      "revisionId": 167938,
+      "timestamp": "2025-07-02T14:28:28Z",
+      "title": "3C-E"
+    },
+    {
+      "exists": true,
+      "pageId": 19993,
+      "requested": "3C-P",
+      "revisionId": 167913,
+      "timestamp": "2025-07-02T14:12:27Z",
+      "title": "3C-P"
+    },
+    {
+      "exists": true,
+      "pageId": 13633,
+      "requested": "4-AcO-DET",
+      "revisionId": 167936,
+      "timestamp": "2025-07-02T14:27:37Z",
+      "title": "4-AcO-DET"
+    },
+    {
+      "exists": true,
+      "pageId": 158,
+      "requested": "4-AcO-DMT",
+      "revisionId": 166908,
+      "timestamp": "2025-05-02T23:56:35Z",
+      "title": "4-AcO-DMT"
+    },
+    {
+      "exists": true,
+      "pageId": 10770,
+      "requested": "4-AcO-DiPT",
+      "revisionId": 152493,
+      "timestamp": "2022-06-30T05:46:39Z",
+      "title": "4-AcO-DiPT"
+    },
+    {
+      "exists": true,
+      "pageId": 6372,
+      "requested": "4-AcO-MET",
+      "revisionId": 166896,
+      "timestamp": "2025-05-01T18:13:38Z",
+      "title": "4-AcO-MET"
+    },
+    {
+      "exists": true,
+      "pageId": 13370,
+      "requested": "4-AcO-MiPT",
+      "revisionId": 158921,
+      "timestamp": "2024-01-19T18:21:54Z",
+      "title": "4-AcO-MiPT"
+    },
+    {
+      "exists": true,
+      "pageId": 22597,
+      "requested": "4-BMC",
+      "revisionId": 163480,
+      "timestamp": "2024-08-14T11:11:16Z",
+      "title": "4-BMC"
+    },
+    {
+      "exists": true,
+      "pageId": 9221,
+      "requested": "4-FA",
+      "revisionId": 165027,
+      "timestamp": "2024-12-09T21:18:01Z",
+      "title": "4-FA"
+    },
+    {
+      "exists": true,
+      "pageId": 13629,
+      "requested": "4-FMA",
+      "revisionId": 168326,
+      "timestamp": "2025-07-21T20:49:14Z",
+      "title": "4-FMA"
+    },
+    {
+      "exists": true,
+      "pageId": 10774,
+      "requested": "4-HO-DET",
+      "revisionId": 159235,
+      "timestamp": "2024-02-26T11:44:32Z",
+      "title": "4-HO-DET"
+    },
+    {
+      "exists": true,
+      "pageId": 13164,
+      "requested": "4-HO-DPT",
+      "revisionId": 167930,
+      "timestamp": "2025-07-02T14:23:54Z",
+      "title": "4-HO-DPT"
+    },
+    {
+      "exists": true,
+      "pageId": 13366,
+      "requested": "4-HO-DiPT",
+      "revisionId": 146514,
+      "timestamp": "2021-05-29T16:44:22Z",
+      "title": "4-HO-DiPT"
+    },
+    {
+      "exists": true,
+      "pageId": 13221,
+      "requested": "4-HO-EPT",
+      "revisionId": 167931,
+      "timestamp": "2025-07-02T14:24:26Z",
+      "title": "4-HO-EPT"
+    },
+    {
+      "exists": true,
+      "pageId": 9696,
+      "requested": "4-HO-MET",
+      "revisionId": 154396,
+      "timestamp": "2022-11-12T18:46:07Z",
+      "title": "4-HO-MET"
+    },
+    {
+      "exists": true,
+      "pageId": 13734,
+      "requested": "4-HO-MPT",
+      "revisionId": 146520,
+      "timestamp": "2021-05-29T17:12:14Z",
+      "title": "4-HO-MPT"
+    },
+    {
+      "exists": true,
+      "pageId": 6142,
+      "requested": "4-HO-MiPT",
+      "revisionId": 166825,
+      "timestamp": "2025-04-24T19:50:37Z",
+      "title": "4-HO-MiPT"
+    },
+    {
+      "exists": true,
+      "pageId": 10790,
+      "requested": "4-MeO-PCP",
+      "revisionId": 167924,
+      "timestamp": "2025-07-02T14:20:56Z",
+      "title": "4-MeO-PCP"
+    },
+    {
+      "exists": true,
+      "pageId": 11503,
+      "requested": "4F-EPH",
+      "revisionId": 162854,
+      "timestamp": "2024-07-03T01:39:19Z",
+      "title": "4F-EPH"
+    },
+    {
+      "exists": true,
+      "pageId": 10801,
+      "requested": "4F-MPH",
+      "revisionId": 168337,
+      "timestamp": "2025-07-21T21:06:35Z",
+      "title": "4F-MPH"
+    },
+    {
+      "exists": true,
+      "pageId": 11753,
+      "requested": "5-APB",
+      "revisionId": 167642,
+      "timestamp": "2025-06-26T13:56:38Z",
+      "title": "5-APB"
+    },
+    {
+      "exists": true,
+      "pageId": 12933,
+      "requested": "5-Hydroxytryptophan",
+      "revisionId": 162857,
+      "timestamp": "2024-07-03T01:51:00Z",
+      "title": "5-Hydroxytryptophan"
+    },
+    {
+      "exists": true,
+      "pageId": 13689,
+      "requested": "5-MAPB",
+      "revisionId": 170331,
+      "timestamp": "2026-10-14T02:48:55Z",
+      "title": "5-MAPB"
+    },
+    {
+      "exists": true,
+      "pageId": 7669,
+      "requested": "5-MeO-DALT",
+      "revisionId": 170101,
+      "timestamp": "2026-03-11T13:08:22Z",
+      "title": "5-MeO-DALT"
+    },
+    {
+      "exists": true,
+      "pageId": 6839,
+      "requested": "5-MeO-DMT",
+      "revisionId": 170028,
+      "timestamp": "2026-02-04T12:56:14Z",
+      "title": "5-MeO-DMT"
+    },
+    {
+      "exists": true,
+      "pageId": 10678,
+      "requested": "5-MeO-DiBF",
+      "revisionId": 160505,
+      "timestamp": "2024-04-21T23:37:16Z",
+      "title": "5-MeO-DiBF"
+    },
+    {
+      "exists": true,
+      "pageId": 11058,
+      "requested": "5-MeO-DiPT",
+      "revisionId": 166957,
+      "timestamp": "2025-05-06T16:29:23Z",
+      "title": "5-MeO-DiPT"
+    },
+    {
+      "exists": true,
+      "pageId": 14,
+      "requested": "5-MeO-MiPT",
+      "revisionId": 164908,
+      "timestamp": "2024-11-24T13:31:39Z",
+      "title": "5-MeO-MiPT"
+    },
+    {
+      "exists": true,
+      "pageId": 7209,
+      "requested": "5F-AKB48",
+      "revisionId": 165651,
+      "timestamp": "2025-01-31T19:18:16Z",
+      "title": "5F-AKB48"
+    },
+    {
+      "exists": true,
+      "pageId": 8828,
+      "requested": "5F-PB-22",
+      "revisionId": 152755,
+      "timestamp": "2022-07-23T00:31:50Z",
+      "title": "5F-PB-22"
+    },
+    {
+      "exists": true,
+      "pageId": 12846,
+      "requested": "6-APB",
+      "revisionId": 170342,
+      "timestamp": "2026-10-19T05:22:29Z",
+      "title": "6-APB"
+    },
+    {
+      "exists": true,
+      "pageId": 13231,
+      "requested": "6-APDB",
+      "revisionId": 167645,
+      "timestamp": "2025-06-26T13:57:42Z",
+      "title": "6-APDB"
+    },
+    {
+      "exists": true,
+      "pageId": 13226,
+      "requested": "8-Chlorotheophylline",
+      "revisionId": 162416,
+      "timestamp": "2024-06-16T08:32:25Z",
+      "title": "8-Chlorotheophylline"
+    },
+    {
+      "exists": true,
+      "pageId": 13348,
+      "requested": "A-PHP",
+      "revisionId": 167934,
+      "timestamp": "2025-07-02T14:26:28Z",
+      "title": "A-PHP"
+    },
+    {
+      "exists": true,
+      "pageId": 9342,
+      "requested": "A-PVP",
+      "revisionId": 170330,
+      "timestamp": "2026-10-14T02:45:22Z",
+      "title": "A-PVP"
+    },
+    {
+      "exists": true,
+      "pageId": 7198,
+      "requested": "AB-FUBINACA",
+      "revisionId": 152757,
+      "timestamp": "2022-07-23T00:41:36Z",
+      "title": "AB-FUBINACA"
+    },
+    {
+      "exists": true,
+      "pageId": 335,
+      "requested": "AL-LAD",
+      "revisionId": 152469,
+      "timestamp": "2022-06-30T04:16:49Z",
+      "title": "AL-LAD"
+    },
+    {
+      "exists": true,
+      "pageId": 10346,
+      "requested": "ALD-52",
+      "revisionId": 158609,
+      "timestamp": "2023-12-10T06:53:08Z",
+      "title": "ALD-52"
+    },
+    {
+      "exists": true,
+      "pageId": 14151,
+      "requested": "APICA",
+      "revisionId": 165650,
+      "timestamp": "2025-01-31T19:18:12Z",
+      "title": "APICA"
+    },
+    {
+      "exists": true,
+      "pageId": 11934,
+      "requested": "Acetylfentanyl",
+      "revisionId": 160524,
+      "timestamp": "2024-04-21T23:49:04Z",
+      "title": "Acetylfentanyl"
+    },
+    {
+      "exists": true,
+      "pageId": 14490,
+      "requested": "Adrafinil",
+      "revisionId": 153010,
+      "timestamp": "2022-08-02T19:06:14Z",
+      "title": "Adrafinil"
+    },
+    {
+      "exists": true,
+      "pageId": 15691,
+      "requested": "Alcohol",
+      "revisionId": 170265,
+      "timestamp": "2026-07-31T22:29:07Z",
+      "title": "Alcohol"
+    },
+    {
+      "exists": true,
+      "pageId": 10972,
+      "requested": "Allylescaline",
+      "revisionId": 167926,
+      "timestamp": "2025-07-02T14:21:50Z",
+      "title": "Allylescaline"
+    },
+    {
+      "exists": true,
+      "pageId": 12178,
+      "requested": "Alpha-GPC",
+      "revisionId": 160492,
+      "timestamp": "2024-04-21T23:23:30Z",
+      "title": "Alpha-GPC"
+    },
+    {
+      "exists": true,
+      "pageId": 4015,
+      "requested": "Alprazolam",
+      "revisionId": 166217,
+      "timestamp": "2025-03-09T18:35:26Z",
+      "title": "Alprazolam"
+    },
+    {
+      "exists": true,
+      "pageId": 13972,
+      "requested": "Amanita muscaria",
+      "revisionId": 169995,
+      "timestamp": "2026-01-06T13:12:44Z",
+      "title": "Amanita muscaria"
+    },
+    {
+      "exists": true,
+      "pageId": 1227,
+      "requested": "Amphetamine",
+      "revisionId": 170328,
+      "timestamp": "2026-10-14T02:42:29Z",
+      "title": "Amphetamine"
+    },
+    {
+      "exists": true,
+      "pageId": 19739,
+      "requested": "Amphetamine (disambiguation)",
+      "revisionId": 148528,
+      "timestamp": "2021-11-29T20:44:18Z",
+      "title": "Amphetamine (disambiguation)"
+    },
+    {
+      "exists": true,
+      "pageId": 13389,
+      "requested": "Anadenanthera peregrina",
+      "revisionId": 169825,
+      "timestamp": "2025-11-29T04:22:07Z",
+      "title": "Anadenanthera peregrina"
+    },
+    {
+      "exists": true,
+      "pageId": 14537,
+      "requested": "Aniracetam",
+      "revisionId": 165605,
+      "timestamp": "2025-01-31T00:35:23Z",
+      "title": "Aniracetam"
+    },
+    {
+      "exists": true,
+      "pageId": 19431,
+      "requested": "Antidepressants",
+      "revisionId": 161420,
+      "timestamp": "2024-05-13T21:47:06Z",
+      "title": "Antidepressants"
+    },
+    {
+      "exists": true,
+      "pageId": 118,
+      "requested": "Antihistamine",
+      "revisionId": 169862,
+      "timestamp": "2025-11-29T04:22:09Z",
+      "title": "Antihistamine"
+    },
+    {
+      "exists": true,
+      "pageId": 6386,
+      "requested": "Antipsychotic",
+      "revisionId": 165866,
+      "timestamp": "2025-02-12T22:02:09Z",
+      "title": "Antipsychotic"
+    },
+    {
+      "exists": false,
+      "pageId": null,
+      "requested": "Apomorphine",
+      "revisionId": null,
+      "timestamp": null,
+      "title": "Apomorphine"
+    },
+    {
+      "exists": true,
+      "pageId": 11967,
+      "requested": "Armodafinil",
+      "revisionId": 162768,
+      "timestamp": "2024-07-01T18:10:48Z",
+      "title": "Armodafinil"
+    },
+    {
+      "exists": true,
+      "pageId": 4959,
+      "requested": "Arylcyclohexylamines",
+      "revisionId": 163654,
+      "timestamp": "2024-08-28T22:28:52Z",
+      "title": "Arylcyclohexylamines"
+    },
+    {
+      "exists": true,
+      "pageId": 12468,
+      "requested": "Atropa belladonna",
+      "revisionId": 169821,
+      "timestamp": "2025-11-29T04:20:52Z",
+      "title": "Atropa belladonna"
+    },
+    {
+      "exists": true,
+      "pageId": 34,
+      "requested": "Ayahuasca",
+      "revisionId": 167169,
+      "timestamp": "2025-05-19T00:46:20Z",
+      "title": "Ayahuasca"
+    },
+    {
+      "exists": true,
+      "pageId": 19415,
+      "requested": "Baclofen",
+      "revisionId": 170095,
+      "timestamp": "2026-03-07T02:50:51Z",
+      "title": "Baclofen"
+    },
+    {
+      "exists": true,
+      "pageId": 4965,
+      "requested": "Banisteriopsis caapi",
+      "revisionId": 152698,
+      "timestamp": "2022-07-21T17:44:20Z",
+      "title": "Banisteriopsis caapi"
+    },
+    {
+      "exists": true,
+      "pageId": 13133,
+      "requested": "Barbiturates",
+      "revisionId": 154893,
+      "timestamp": "2023-01-14T09:25:07Z",
+      "title": "Barbiturates"
+    },
+    {
+      "exists": true,
+      "pageId": 1208,
+      "requested": "Benzodiazepines",
+      "revisionId": 170057,
+      "timestamp": "2026-02-20T07:31:18Z",
+      "title": "Benzodiazepines"
+    },
+    {
+      "exists": true,
+      "pageId": 7544,
+      "requested": "Benzydamine",
+      "revisionId": 169846,
+      "timestamp": "2025-11-29T04:22:08Z",
+      "title": "Benzydamine"
+    },
+    {
+      "exists": true,
+      "pageId": 35,
+      "requested": "Beta-Carboline",
+      "revisionId": 143112,
+      "timestamp": "2020-09-24T23:27:12Z",
+      "title": "Beta-Carboline"
+    },
+    {
+      "exists": true,
+      "pageId": 19400,
+      "requested": "Blue Lotus",
+      "revisionId": 170371,
+      "timestamp": "2026-10-30T18:28:15Z",
+      "title": "Blue lotus"
+    },
+    {
+      "exists": true,
+      "pageId": 10438,
+      "requested": "Bromantane",
+      "revisionId": 166408,
+      "timestamp": "2025-03-21T18:55:35Z",
+      "title": "Bromantane"
+    },
+    {
+      "exists": true,
+      "pageId": 20697,
+      "requested": "Bromazepam",
+      "revisionId": 165438,
+      "timestamp": "2025-01-14T06:58:16Z",
+      "title": "Bromazepam"
+    },
+    {
+      "exists": false,
+      "pageId": null,
+      "requested": "Bromazolam",
+      "revisionId": null,
+      "timestamp": null,
+      "title": "Bromazolam"
+    },
+    {
+      "exists": true,
+      "pageId": 12880,
+      "requested": "Bromo-DragonFLY",
+      "revisionId": 167184,
+      "timestamp": "2025-05-19T18:06:37Z",
+      "title": "Bromo-DragonFLY"
+    },
+    {
+      "exists": true,
+      "pageId": 13200,
+      "requested": "Bufotenin",
+      "revisionId": 159928,
+      "timestamp": "2024-04-07T19:54:34Z",
+      "title": "Bufotenin"
+    },
+    {
+      "exists": true,
+      "pageId": 12480,
+      "requested": "Buprenorphine",
+      "revisionId": 165586,
+      "timestamp": "2025-01-30T23:45:25Z",
+      "title": "Buprenorphine"
+    },
+    {
+      "exists": true,
+      "pageId": 20796,
+      "requested": "Buspirone",
+      "revisionId": 170301,
+      "timestamp": "2026-10-09T08:35:19Z",
+      "title": "Buspirone"
+    },
+    {
+      "exists": true,
+      "pageId": 13422,
+      "requested": "Butylone",
+      "revisionId": 165050,
+      "timestamp": "2024-12-09T21:57:27Z",
+      "title": "Butylone"
+    },
+    {
+      "exists": true,
+      "pageId": 4442,
+      "requested": "Caffeine",
+      "revisionId": 168622,
+      "timestamp": "2025-08-23T14:30:53Z",
+      "title": "Caffeine"
+    },
+    {
+      "exists": true,
+      "pageId": 14158,
+      "requested": "Cake",
+      "revisionId": 122406,
+      "timestamp": "2018-02-09T17:04:00Z",
+      "title": "Cake"
+    },
+    {
+      "exists": true,
+      "pageId": 16625,
+      "requested": "Cannabidiol",
+      "revisionId": 169451,
+      "timestamp": "2025-11-13T00:26:30Z",
+      "title": "Cannabidiol"
+    },
+    {
+      "exists": true,
+      "pageId": 6033,
+      "requested": "Cannabinoid",
+      "revisionId": 160390,
+      "timestamp": "2024-04-21T22:59:13Z",
+      "title": "Cannabinoid"
+    },
+    {
+      "exists": true,
+      "pageId": 4016,
+      "requested": "Cannabis",
+      "revisionId": 168491,
+      "timestamp": "2025-08-08T14:53:34Z",
+      "title": "Cannabis"
+    },
+    {
+      "exists": true,
+      "pageId": 13160,
+      "requested": "Carisoprodol",
+      "revisionId": 167929,
+      "timestamp": "2025-07-02T14:23:22Z",
+      "title": "Carisoprodol"
+    },
+    {
+      "exists": true,
+      "pageId": 19820,
+      "requested": "Cathinone",
+      "revisionId": 170237,
+      "timestamp": "2026-07-17T21:03:29Z",
+      "title": "Cathinone"
+    },
+    {
+      "exists": true,
+      "pageId": 13083,
+      "requested": "Changa",
+      "revisionId": 160369,
+      "timestamp": "2024-04-21T22:50:12Z",
+      "title": "Changa"
+    },
+    {
+      "exists": false,
+      "pageId": null,
+      "requested": "Chlordiazepoxide",
+      "revisionId": null,
+      "timestamp": null,
+      "title": "Chlordiazepoxide"
+    },
+    {
+      "exists": true,
+      "pageId": 12152,
+      "requested": "Choline bitartrate",
+      "revisionId": 168576,
+      "timestamp": "2025-08-16T17:13:13Z",
+      "title": "Choline bitartrate"
+    },
+    {
+      "exists": false,
+      "pageId": null,
+      "requested": "Cinolazepam",
+      "revisionId": null,
+      "timestamp": null,
+      "title": "Cinolazepam"
+    },
+    {
+      "exists": true,
+      "pageId": 12167,
+      "requested": "Citicoline",
+      "revisionId": 160778,
+      "timestamp": "2024-04-30T18:30:30Z",
+      "title": "Citicoline"
+    },
+    {
+      "exists": true,
+      "pageId": 13067,
+      "requested": "Classical psychedelics",
+      "revisionId": 152460,
+      "timestamp": "2022-06-29T21:50:44Z",
+      "title": "Classical psychedelics"
+    },
+    {
+      "exists": true,
+      "pageId": 9975,
+      "requested": "Clonazepam",
+      "revisionId": 165796,
+      "timestamp": "2025-02-08T01:09:54Z",
+      "title": "Clonazepam"
+    },
+    {
+      "exists": true,
+      "pageId": 9381,
+      "requested": "Clonazolam",
+      "revisionId": 167213,
+      "timestamp": "2025-05-31T14:36:58Z",
+      "title": "Clonazolam"
+    },
+    {
+      "exists": true,
+      "pageId": 14817,
+      "requested": "Clonidine",
+      "revisionId": 170392,
+      "timestamp": "2026-11-01T01:15:59Z",
+      "title": "Clonidine"
+    },
+    {
+      "exists": true,
+      "pageId": 24274,
+      "requested": "Coca",
+      "revisionId": 167651,
+      "timestamp": "2025-06-26T14:02:02Z",
+      "title": "Coca"
+    },
+    {
+      "exists": true,
+      "pageId": 4430,
+      "requested": "Cocaine",
+      "revisionId": 170325,
+      "timestamp": "2026-10-14T02:18:37Z",
+      "title": "Cocaine"
+    },
+    {
+      "exists": true,
+      "pageId": 17088,
+      "requested": "Cocoa",
+      "revisionId": 167318,
+      "timestamp": "2025-06-09T19:34:32Z",
+      "title": "Cocoa"
+    },
+    {
+      "exists": true,
+      "pageId": 1402,
+      "requested": "Codeine",
+      "revisionId": 167123,
+      "timestamp": "2025-05-16T17:27:53Z",
+      "title": "Codeine"
+    },
+    {
+      "exists": true,
+      "pageId": 11598,
+      "requested": "Coluracetam",
+      "revisionId": 165606,
+      "timestamp": "2025-01-31T00:35:31Z",
+      "title": "Coluracetam"
+    },
+    {
+      "exists": true,
+      "pageId": 12005,
+      "requested": "Creatine",
+      "revisionId": 162067,
+      "timestamp": "2024-05-30T21:28:37Z",
+      "title": "Creatine"
+    },
+    {
+      "exists": true,
+      "pageId": 16169,
+      "requested": "Cyclazodone",
+      "revisionId": 159711,
+      "timestamp": "2024-03-31T16:54:49Z",
+      "title": "Cyclazodone"
+    },
+    {
+      "exists": true,
+      "pageId": 13331,
+      "requested": "DET",
+      "revisionId": 152477,
+      "timestamp": "2022-06-30T04:58:53Z",
+      "title": "DET"
+    },
+    {
+      "exists": true,
+      "pageId": 7288,
+      "requested": "DMT",
+      "revisionId": 170027,
+      "timestamp": "2026-02-04T12:54:39Z",
+      "title": "DMT"
+    },
+    {
+      "exists": true,
+      "pageId": 4001,
+      "requested": "DOB",
+      "revisionId": 166920,
+      "timestamp": "2025-05-02T23:58:50Z",
+      "title": "DOB"
+    },
+    {
+      "exists": true,
+      "pageId": 18,
+      "requested": "DOC",
+      "revisionId": 166919,
+      "timestamp": "2025-05-02T23:58:42Z",
+      "title": "DOC"
+    },
+    {
+      "exists": true,
+      "pageId": 10778,
+      "requested": "DOI",
+      "revisionId": 166917,
+      "timestamp": "2025-05-02T23:58:13Z",
+      "title": "DOI"
+    },
+    {
+      "exists": true,
+      "pageId": 19,
+      "requested": "DOM",
+      "revisionId": 166918,
+      "timestamp": "2025-05-02T23:58:35Z",
+      "title": "DOM"
+    },
+    {
+      "exists": true,
+      "pageId": 12673,
+      "requested": "DOx",
+      "revisionId": 166911,
+      "timestamp": "2025-05-02T23:57:25Z",
+      "title": "DOx"
+    },
+    {
+      "exists": true,
+      "pageId": 9297,
+      "requested": "DPT",
+      "revisionId": 170205,
+      "timestamp": "2026-06-24T14:45:26Z",
+      "title": "DPT"
+    },
+    {
+      "exists": true,
+      "pageId": 160,
+      "requested": "Datura",
+      "revisionId": 169844,
+      "timestamp": "2025-11-29T04:22:08Z",
+      "title": "Datura"
+    },
+    {
+      "exists": true,
+      "pageId": 11404,
+      "requested": "Datura (botany)",
+      "revisionId": 153067,
+      "timestamp": "2022-08-04T20:01:17Z",
+      "title": "Datura (botany)"
+    },
+    {
+      "exists": true,
+      "pageId": 24,
+      "requested": "Deliriant",
+      "revisionId": 169836,
+      "timestamp": "2025-11-29T04:22:08Z",
+      "title": "Deliriant"
+    },
+    {
+      "exists": true,
+      "pageId": 1172,
+      "requested": "Depressant",
+      "revisionId": 162377,
+      "timestamp": "2024-06-13T15:12:58Z",
+      "title": "Depressant"
+    },
+    {
+      "exists": true,
+      "pageId": 7339,
+      "requested": "Deschloroetizolam",
+      "revisionId": 153221,
+      "timestamp": "2022-08-17T10:02:45Z",
+      "title": "Deschloroetizolam"
+    },
+    {
+      "exists": true,
+      "pageId": 11166,
+      "requested": "Deschloroketamine",
+      "revisionId": 170381,
+      "timestamp": "2026-10-31T01:44:24Z",
+      "title": "Deschloroketamine"
+    },
+    {
+      "exists": true,
+      "pageId": 16288,
+      "requested": "Desomorphine",
+      "revisionId": 169793,
+      "timestamp": "2025-11-29T03:53:26Z",
+      "title": "Desomorphine"
+    },
+    {
+      "exists": true,
+      "pageId": 13091,
+      "requested": "Desoxypipradrol",
+      "revisionId": 152968,
+      "timestamp": "2022-08-01T00:39:50Z",
+      "title": "Desoxypipradrol"
+    },
+    {
+      "exists": true,
+      "pageId": 13204,
+      "requested": "Dextroamphetamine",
+      "revisionId": 166900,
+      "timestamp": "2025-05-02T23:35:27Z",
+      "title": "Dextroamphetamine"
+    },
+    {
+      "exists": true,
+      "pageId": 163,
+      "requested": "Dextromethorphan",
+      "revisionId": 170322,
+      "timestamp": "2026-10-14T02:03:46Z",
+      "title": "Dextromethorphan"
+    },
+    {
+      "exists": true,
+      "pageId": 13188,
+      "requested": "Dextropropoxyphene",
+      "revisionId": 160526,
+      "timestamp": "2024-04-21T23:49:39Z",
+      "title": "Dextropropoxyphene"
+    },
+    {
+      "exists": true,
+      "pageId": 10772,
+      "requested": "DiPT",
+      "revisionId": 167041,
+      "timestamp": "2025-05-10T18:16:19Z",
+      "title": "DiPT"
+    },
+    {
+      "exists": true,
+      "pageId": 13243,
+      "requested": "Diarylethylamines",
+      "revisionId": 163657,
+      "timestamp": "2024-08-29T00:14:40Z",
+      "title": "Diarylethylamines"
+    },
+    {
+      "exists": true,
+      "pageId": 8916,
+      "requested": "Diazepam",
+      "revisionId": 168156,
+      "timestamp": "2025-07-11T14:47:10Z",
+      "title": "Diazepam"
+    },
+    {
+      "exists": true,
+      "pageId": 12918,
+      "requested": "Dichloropane",
+      "revisionId": 167640,
+      "timestamp": "2025-06-26T13:56:18Z",
+      "title": "Dichloropane"
+    },
+    {
+      "exists": true,
+      "pageId": 7653,
+      "requested": "Diclazepam",
+      "revisionId": 155493,
+      "timestamp": "2023-02-06T01:21:27Z",
+      "title": "Diclazepam"
+    },
+    {
+      "exists": true,
+      "pageId": 8800,
+      "requested": "Dihydrocodeine",
+      "revisionId": 159916,
+      "timestamp": "2024-04-07T19:24:33Z",
+      "title": "Dihydrocodeine"
+    },
+    {
+      "exists": true,
+      "pageId": 159,
+      "requested": "Diphenhydramine",
+      "revisionId": 169998,
+      "timestamp": "2026-01-08T01:05:55Z",
+      "title": "Diphenhydramine"
+    },
+    {
+      "exists": true,
+      "pageId": 7572,
+      "requested": "Diphenidine",
+      "revisionId": 170054,
+      "timestamp": "2026-02-18T03:39:25Z",
+      "title": "Diphenidine"
+    },
+    {
+      "exists": true,
+      "pageId": 23,
+      "requested": "Dissociatives",
+      "revisionId": 169765,
+      "timestamp": "2025-11-28T12:40:09Z",
+      "title": "Dissociatives"
+    },
+    {
+      "exists": true,
+      "pageId": 14860,
+      "requested": "EPT",
+      "revisionId": 152479,
+      "timestamp": "2022-06-30T05:07:26Z",
+      "title": "EPT"
+    },
+    {
+      "exists": true,
+      "pageId": 13003,
+      "requested": "ETH-CAT",
+      "revisionId": 159816,
+      "timestamp": "2024-04-05T12:23:09Z",
+      "title": "ETH-CAT"
+    },
+    {
+      "exists": true,
+      "pageId": 10731,
+      "requested": "ETH-LAD",
+      "revisionId": 152471,
+      "timestamp": "2022-06-30T04:34:40Z",
+      "title": "ETH-LAD"
+    },
+    {
+      "exists": true,
+      "pageId": 13210,
+      "requested": "Efavirenz",
+      "revisionId": 160508,
+      "timestamp": "2024-04-21T23:39:59Z",
+      "title": "Efavirenz"
+    },
+    {
+      "exists": true,
+      "pageId": 1162,
+      "requested": "Entactogen",
+      "revisionId": 162375,
+      "timestamp": "2024-06-13T14:58:51Z",
+      "title": "Entactogen"
+    },
+    {
+      "exists": true,
+      "pageId": 6008,
+      "requested": "Entheogen",
+      "revisionId": 170096,
+      "timestamp": "2026-03-07T16:35:18Z",
+      "title": "Entheogen"
+    },
+    {
+      "exists": true,
+      "pageId": 16439,
+      "requested": "Ephedrine",
+      "revisionId": 170117,
+      "timestamp": "2026-03-31T04:41:27Z",
+      "title": "Ephedrine"
+    },
+    {
+      "exists": true,
+      "pageId": 9709,
+      "requested": "Ephenidine",
+      "revisionId": 161206,
+      "timestamp": "2024-05-10T09:43:27Z",
+      "title": "Ephenidine"
+    },
+    {
+      "exists": true,
+      "pageId": 16699,
+      "requested": "Ephylone",
+      "revisionId": 152942,
+      "timestamp": "2022-07-31T22:15:07Z",
+      "title": "Ephylone"
+    },
+    {
+      "exists": true,
+      "pageId": 7711,
+      "requested": "Escaline",
+      "revisionId": 162026,
+      "timestamp": "2024-05-29T13:23:05Z",
+      "title": "Escaline"
+    },
+    {
+      "exists": true,
+      "pageId": 17009,
+      "requested": "Eszopiclone",
+      "revisionId": 165413,
+      "timestamp": "2025-01-12T03:45:20Z",
+      "title": "Eszopiclone"
+    },
+    {
+      "exists": true,
+      "pageId": 9019,
+      "requested": "Ethylmorphine",
+      "revisionId": 161204,
+      "timestamp": "2024-05-10T08:25:19Z",
+      "title": "Ethylmorphine"
+    },
+    {
+      "exists": true,
+      "pageId": 13419,
+      "requested": "Ethylone",
+      "revisionId": 166907,
+      "timestamp": "2025-05-02T23:56:25Z",
+      "title": "Ethylone"
+    },
+    {
+      "exists": true,
+      "pageId": 6168,
+      "requested": "Ethylphenidate",
+      "revisionId": 166906,
+      "timestamp": "2025-05-02T23:56:15Z",
+      "title": "Ethylphenidate"
+    },
+    {
+      "exists": true,
+      "pageId": 4403,
+      "requested": "Etizolam",
+      "revisionId": 160168,
+      "timestamp": "2024-04-16T14:22:02Z",
+      "title": "Etizolam"
+    },
+    {
+      "exists": false,
+      "pageId": null,
+      "requested": "Etomidate",
+      "revisionId": null,
+      "timestamp": null,
+      "title": "Etomidate"
+    },
+    {
+      "exists": true,
+      "pageId": 19240,
+      "requested": "Eugeroics",
+      "revisionId": 150518,
+      "timestamp": "2022-03-12T17:25:52Z",
+      "title": "Eugeroics"
+    },
+    {
+      "exists": true,
+      "pageId": 13570,
+      "requested": "F-Phenibut",
+      "revisionId": 169792,
+      "timestamp": "2025-11-29T03:53:23Z",
+      "title": "F-Phenibut"
+    },
+    {
+      "exists": true,
+      "pageId": 21230,
+      "requested": "Fenethylline",
+      "revisionId": 167945,
+      "timestamp": "2025-07-02T14:36:16Z",
+      "title": "Fenethylline"
+    },
+    {
+      "exists": true,
+      "pageId": 10792,
+      "requested": "Fentanyl",
+      "revisionId": 170274,
+      "timestamp": "2026-08-16T14:35:34Z",
+      "title": "Fentanyl"
+    },
+    {
+      "exists": true,
+      "pageId": 19527,
+      "requested": "Flualprazolam",
+      "revisionId": 165568,
+      "timestamp": "2025-01-30T23:05:42Z",
+      "title": "Flualprazolam"
+    },
+    {
+      "exists": true,
+      "pageId": 9931,
+      "requested": "Flubromazepam",
+      "revisionId": 156980,
+      "timestamp": "2023-05-11T21:38:05Z",
+      "title": "Flubromazepam"
+    },
+    {
+      "exists": true,
+      "pageId": 9736,
+      "requested": "Flubromazolam",
+      "revisionId": 168900,
+      "timestamp": "2025-09-20T02:56:35Z",
+      "title": "Flubromazolam"
+    },
+    {
+      "exists": true,
+      "pageId": 16364,
+      "requested": "Flunitrazepam",
+      "revisionId": 159944,
+      "timestamp": "2024-04-07T20:55:50Z",
+      "title": "Flunitrazepam"
+    },
+    {
+      "exists": true,
+      "pageId": 16714,
+      "requested": "Flunitrazolam",
+      "revisionId": 164319,
+      "timestamp": "2024-09-28T18:26:34Z",
+      "title": "Flunitrazolam"
+    },
+    {
+      "exists": true,
+      "pageId": 6180,
+      "requested": "GBL",
+      "revisionId": 170335,
+      "timestamp": "2026-10-14T02:56:59Z",
+      "title": "GBL"
+    },
+    {
+      "exists": true,
+      "pageId": 4566,
+      "requested": "GHB",
+      "revisionId": 170341,
+      "timestamp": "2026-10-16T00:24:00Z",
+      "title": "GHB"
+    },
+    {
+      "exists": true,
+      "pageId": 9818,
+      "requested": "Gabapentin",
+      "revisionId": 169791,
+      "timestamp": "2025-11-29T03:53:20Z",
+      "title": "Gabapentin"
+    },
+    {
+      "exists": true,
+      "pageId": 19817,
+      "requested": "Gaboxadol",
+      "revisionId": 165903,
+      "timestamp": "2025-02-15T20:39:39Z",
+      "title": "Gaboxadol"
+    },
+    {
+      "exists": true,
+      "pageId": 12218,
+      "requested": "Galantamine",
+      "revisionId": 166449,
+      "timestamp": "2025-03-25T02:17:18Z",
+      "title": "Galantamine"
+    },
+    {
+      "exists": true,
+      "pageId": 20470,
+      "requested": "Grayanotoxin",
+      "revisionId": 166341,
+      "timestamp": "2025-03-16T19:35:44Z",
+      "title": "Grayanotoxin"
+    },
+    {
+      "exists": true,
+      "pageId": 19292,
+      "requested": "HXE",
+      "revisionId": 158548,
+      "timestamp": "2023-12-05T22:13:46Z",
+      "title": "HXE"
+    },
+    {
+      "exists": true,
+      "pageId": 33,
+      "requested": "Hallucinogens",
+      "revisionId": 162155,
+      "timestamp": "2024-06-02T17:20:29Z",
+      "title": "Hallucinogens"
+    },
+    {
+      "exists": true,
+      "pageId": 13282,
+      "requested": "Haloperidol",
+      "revisionId": 170312,
+      "timestamp": "2026-10-14T01:32:30Z",
+      "title": "Haloperidol"
+    },
+    {
+      "exists": true,
+      "pageId": 37,
+      "requested": "Harmala alkaloid",
+      "revisionId": 165341,
+      "timestamp": "2025-01-06T18:54:50Z",
+      "title": "Harmala alkaloid"
+    },
+    {
+      "exists": true,
+      "pageId": 1524,
+      "requested": "Heroin",
+      "revisionId": 165588,
+      "timestamp": "2025-01-30T23:46:48Z",
+      "title": "Heroin"
+    },
+    {
+      "exists": true,
+      "pageId": 13120,
+      "requested": "Hexedrone",
+      "revisionId": 160515,
+      "timestamp": "2024-04-21T23:45:02Z",
+      "title": "Hexedrone"
+    },
+    {
+      "exists": true,
+      "pageId": 10671,
+      "requested": "Hydrocodone",
+      "revisionId": 160530,
+      "timestamp": "2024-04-21T23:50:30Z",
+      "title": "Hydrocodone"
+    },
+    {
+      "exists": true,
+      "pageId": 13606,
+      "requested": "Hydromorphone",
+      "revisionId": 169460,
+      "timestamp": "2025-11-13T11:16:32Z",
+      "title": "Hydromorphone"
+    },
+    {
+      "exists": true,
+      "pageId": 11467,
+      "requested": "Hyoscyamus niger (botany)",
+      "revisionId": 169834,
+      "timestamp": "2025-11-29T04:22:07Z",
+      "title": "Hyoscyamus niger (botany)"
+    },
+    {
+      "exists": true,
+      "pageId": 8879,
+      "requested": "Hypnotic",
+      "revisionId": 153073,
+      "timestamp": "2022-08-04T20:26:17Z",
+      "title": "Hypnotic"
+    },
+    {
+      "exists": true,
+      "pageId": 13324,
+      "requested": "Ibogaine",
+      "revisionId": 167185,
+      "timestamp": "2025-05-19T18:21:52Z",
+      "title": "Ibogaine"
+    },
+    {
+      "exists": true,
+      "pageId": 19468,
+      "requested": "Ibotenic acid",
+      "revisionId": 165901,
+      "timestamp": "2025-02-15T20:38:15Z",
+      "title": "Ibotenic acid"
+    },
+    {
+      "exists": true,
+      "pageId": 13951,
+      "requested": "Inhalants",
+      "revisionId": 170163,
+      "timestamp": "2026-05-23T22:43:34Z",
+      "title": "Inhalants"
+    },
+    {
+      "exists": true,
+      "pageId": 9670,
+      "requested": "Isopropylphenidate",
+      "revisionId": 168028,
+      "timestamp": "2025-07-05T08:11:17Z",
+      "title": "Isopropylphenidate"
+    },
+    {
+      "exists": true,
+      "pageId": 4579,
+      "requested": "JWH-018",
+      "revisionId": 165407,
+      "timestamp": "2025-01-11T18:08:23Z",
+      "title": "JWH-018"
+    },
+    {
+      "exists": true,
+      "pageId": 6819,
+      "requested": "JWH-073",
+      "revisionId": 158320,
+      "timestamp": "2023-10-28T23:04:59Z",
+      "title": "JWH-073"
+    },
+    {
+      "exists": true,
+      "pageId": 15840,
+      "requested": "Kava",
+      "revisionId": 161814,
+      "timestamp": "2024-05-24T20:56:41Z",
+      "title": "Kava"
+    },
+    {
+      "exists": true,
+      "pageId": 167,
+      "requested": "Ketamine",
+      "revisionId": 170276,
+      "timestamp": "2026-08-19T00:09:53Z",
+      "title": "Ketamine"
+    },
+    {
+      "exists": true,
+      "pageId": 1250,
+      "requested": "Kratom",
+      "revisionId": 167476,
+      "timestamp": "2025-06-17T18:48:46Z",
+      "title": "Kratom"
+    },
+    {
+      "exists": true,
+      "pageId": 16908,
+      "requested": "LAE-32",
+      "revisionId": 150762,
+      "timestamp": "2022-04-07T07:15:54Z",
+      "title": "LAE-32"
+    },
+    {
+      "exists": true,
+      "pageId": 9,
+      "requested": "LSA",
+      "revisionId": 167652,
+      "timestamp": "2025-06-26T14:02:43Z",
+      "title": "LSA"
+    },
+    {
+      "exists": true,
+      "pageId": 7289,
+      "requested": "LSD",
+      "revisionId": 169966,
+      "timestamp": "2025-12-11T08:07:17Z",
+      "title": "LSD"
+    },
+    {
+      "exists": true,
+      "pageId": 14529,
+      "requested": "LSM-775",
+      "revisionId": 152473,
+      "timestamp": "2022-06-30T04:40:11Z",
+      "title": "LSM-775"
+    },
+    {
+      "exists": true,
+      "pageId": 10765,
+      "requested": "LSZ",
+      "revisionId": 154633,
+      "timestamp": "2022-12-02T04:58:08Z",
+      "title": "LSZ"
+    },
+    {
+      "exists": true,
+      "pageId": 12791,
+      "requested": "Lisdexamfetamine",
+      "revisionId": 165112,
+      "timestamp": "2024-12-14T20:42:27Z",
+      "title": "Lisdexamfetamine"
+    },
+    {
+      "exists": true,
+      "pageId": 6920,
+      "requested": "Lorazepam",
+      "revisionId": 164350,
+      "timestamp": "2024-10-01T21:26:12Z",
+      "title": "Lorazepam"
+    },
+    {
+      "exists": true,
+      "pageId": 4957,
+      "requested": "Lysergamides",
+      "revisionId": 164957,
+      "timestamp": "2024-11-30T07:26:46Z",
+      "title": "Lysergamides"
+    },
+    {
+      "exists": true,
+      "pageId": 140,
+      "requested": "MAOI",
+      "revisionId": 170154,
+      "timestamp": "2026-05-12T21:36:30Z",
+      "title": "MAOI"
+    },
+    {
+      "exists": true,
+      "pageId": 13598,
+      "requested": "MCPP",
+      "revisionId": 158098,
+      "timestamp": "2023-10-10T19:42:49Z",
+      "title": "MCPP"
+    },
+    {
+      "exists": true,
+      "pageId": 10783,
+      "requested": "MDA",
+      "revisionId": 170314,
+      "timestamp": "2026-10-14T01:36:51Z",
+      "title": "MDA"
+    },
+    {
+      "exists": true,
+      "pageId": 6365,
+      "requested": "MDAI",
+      "revisionId": 162109,
+      "timestamp": "2024-05-31T22:28:55Z",
+      "title": "MDAI"
+    },
+    {
+      "exists": true,
+      "pageId": 13440,
+      "requested": "MDEA",
+      "revisionId": 165041,
+      "timestamp": "2024-12-09T21:44:05Z",
+      "title": "MDEA"
+    },
+    {
+      "exists": true,
+      "pageId": 17,
+      "requested": "MDMA",
+      "revisionId": 165039,
+      "timestamp": "2024-12-09T21:41:18Z",
+      "title": "MDMA"
+    },
+    {
+      "exists": true,
+      "pageId": 10280,
+      "requested": "MDPV",
+      "revisionId": 170329,
+      "timestamp": "2026-10-14T02:43:32Z",
+      "title": "MDPV"
+    },
+    {
+      "exists": true,
+      "pageId": 13351,
+      "requested": "MET",
+      "revisionId": 156396,
+      "timestamp": "2023-03-10T15:10:59Z",
+      "title": "MET"
+    },
+    {
+      "exists": true,
+      "pageId": 13574,
+      "requested": "MPT",
+      "revisionId": 167935,
+      "timestamp": "2025-07-02T14:26:58Z",
+      "title": "MPT"
+    },
+    {
+      "exists": true,
+      "pageId": 19226,
+      "requested": "MXiPr",
+      "revisionId": 158865,
+      "timestamp": "2024-01-14T18:27:52Z",
+      "title": "MXiPr"
+    },
+    {
+      "exists": true,
+      "pageId": 12511,
+      "requested": "Mandragora",
+      "revisionId": 169867,
+      "timestamp": "2025-11-29T04:22:10Z",
+      "title": "Mandragora"
+    },
+    {
+      "exists": true,
+      "pageId": 13663,
+      "requested": "Mandragora officinarum (botany)",
+      "revisionId": 169853,
+      "timestamp": "2025-11-29T04:22:08Z",
+      "title": "Mandragora officinarum (botany)"
+    },
+    {
+      "exists": true,
+      "pageId": 17001,
+      "requested": "Meclofenoxate",
+      "revisionId": 160784,
+      "timestamp": "2024-04-30T18:42:35Z",
+      "title": "Meclofenoxate"
+    },
+    {
+      "exists": true,
+      "pageId": 184,
+      "requested": "Melatonin",
+      "revisionId": 169442,
+      "timestamp": "2025-11-11T18:29:29Z",
+      "title": "Melatonin"
+    },
+    {
+      "exists": true,
+      "pageId": 12345,
+      "requested": "Memantine",
+      "revisionId": 170174,
+      "timestamp": "2026-06-10T08:13:13Z",
+      "title": "Memantine"
+    },
+    {
+      "exists": true,
+      "pageId": 4600,
+      "requested": "Mephedrone",
+      "revisionId": 170326,
+      "timestamp": "2026-10-14T02:35:02Z",
+      "title": "Mephedrone"
+    },
+    {
+      "exists": true,
+      "pageId": 22699,
+      "requested": "Mephenaqualone",
+      "revisionId": 163686,
+      "timestamp": "2024-08-30T14:57:13Z",
+      "title": "Mephenaqualone"
+    },
+    {
+      "exists": true,
+      "pageId": 9541,
+      "requested": "Mescaline",
+      "revisionId": 167134,
+      "timestamp": "2025-05-16T21:33:31Z",
+      "title": "Mescaline"
+    },
+    {
+      "exists": true,
+      "pageId": 13206,
+      "requested": "Methadone",
+      "revisionId": 165589,
+      "timestamp": "2025-01-30T23:48:30Z",
+      "title": "Methadone"
+    },
+    {
+      "exists": true,
+      "pageId": 10804,
+      "requested": "Methallylescaline",
+      "revisionId": 167925,
+      "timestamp": "2025-07-02T14:21:25Z",
+      "title": "Methallylescaline"
+    },
+    {
+      "exists": true,
+      "pageId": 6149,
+      "requested": "Methamphetamine",
+      "revisionId": 169876,
+      "timestamp": "2025-11-29T08:25:14Z",
+      "title": "Methamphetamine"
+    },
+    {
+      "exists": true,
+      "pageId": 10139,
+      "requested": "Methaqualone",
+      "revisionId": 167923,
+      "timestamp": "2025-07-02T14:20:25Z",
+      "title": "Methaqualone"
+    },
+    {
+      "exists": true,
+      "pageId": 14131,
+      "requested": "Methcathinone",
+      "revisionId": 167937,
+      "timestamp": "2025-07-02T14:28:04Z",
+      "title": "Methcathinone"
+    },
+    {
+      "exists": true,
+      "pageId": 9707,
+      "requested": "Methiopropamine",
+      "revisionId": 165043,
+      "timestamp": "2024-12-09T21:45:18Z",
+      "title": "Methiopropamine"
+    },
+    {
+      "exists": true,
+      "pageId": 165,
+      "requested": "Methoxetamine",
+      "revisionId": 162855,
+      "timestamp": "2024-07-03T01:40:43Z",
+      "title": "Methoxetamine"
+    },
+    {
+      "exists": true,
+      "pageId": 1241,
+      "requested": "Methoxphenidine",
+      "revisionId": 152740,
+      "timestamp": "2022-07-22T20:14:10Z",
+      "title": "Methoxphenidine"
+    },
+    {
+      "exists": true,
+      "pageId": 13354,
+      "requested": "Methylnaphthidate",
+      "revisionId": 160518,
+      "timestamp": "2024-04-21T23:45:52Z",
+      "title": "Methylnaphthidate"
+    },
+    {
+      "exists": true,
+      "pageId": 7380,
+      "requested": "Methylone",
+      "revisionId": 160167,
+      "timestamp": "2024-04-16T14:21:08Z",
+      "title": "Methylone"
+    },
+    {
+      "exists": true,
+      "pageId": 1257,
+      "requested": "Methylphenidate",
+      "revisionId": 167047,
+      "timestamp": "2025-05-10T18:44:38Z",
+      "title": "Methylphenidate"
+    },
+    {
+      "exists": true,
+      "pageId": 10797,
+      "requested": "Metizolam",
+      "revisionId": 153216,
+      "timestamp": "2022-08-17T09:52:16Z",
+      "title": "Metizolam"
+    },
+    {
+      "exists": true,
+      "pageId": 10675,
+      "requested": "Mexedrone",
+      "revisionId": 160519,
+      "timestamp": "2024-04-21T23:45:59Z",
+      "title": "Mexedrone"
+    },
+    {
+      "exists": true,
+      "pageId": 16931,
+      "requested": "MiPLA",
+      "revisionId": 152474,
+      "timestamp": "2022-06-30T04:48:29Z",
+      "title": "MiPLA"
+    },
+    {
+      "exists": true,
+      "pageId": 13374,
+      "requested": "MiPT",
+      "revisionId": 157656,
+      "timestamp": "2023-09-17T22:54:43Z",
+      "title": "MiPT"
+    },
+    {
+      "exists": true,
+      "pageId": 19233,
+      "requested": "Midazolam",
+      "revisionId": 162168,
+      "timestamp": "2024-06-03T00:11:45Z",
+      "title": "Midazolam"
+    },
+    {
+      "exists": true,
+      "pageId": 169,
+      "requested": "Mirtazapine",
+      "revisionId": 170132,
+      "timestamp": "2026-04-26T05:07:05Z",
+      "title": "Mirtazapine"
+    },
+    {
+      "exists": true,
+      "pageId": 1199,
+      "requested": "Modafinil",
+      "revisionId": 169730,
+      "timestamp": "2025-11-25T04:31:36Z",
+      "title": "Modafinil"
+    },
+    {
+      "exists": true,
+      "pageId": 16024,
+      "requested": "Morning glory",
+      "revisionId": 169863,
+      "timestamp": "2025-11-29T04:22:09Z",
+      "title": "Morning glory"
+    },
+    {
+      "exists": true,
+      "pageId": 10795,
+      "requested": "Morphine",
+      "revisionId": 169794,
+      "timestamp": "2025-11-29T03:53:29Z",
+      "title": "Morphine"
+    },
+    {
+      "exists": true,
+      "pageId": 12387,
+      "requested": "Myristicin",
+      "revisionId": 170107,
+      "timestamp": "2026-03-17T02:42:27Z",
+      "title": "Myristicin"
+    },
+    {
+      "exists": true,
+      "pageId": 20776,
+      "requested": "N-(2C)-fentanyl",
+      "revisionId": 160528,
+      "timestamp": "2024-04-21T23:50:04Z",
+      "title": "N-(2C)-fentanyl"
+    },
+    {
+      "exists": true,
+      "pageId": 11603,
+      "requested": "N-Acetylcysteine",
+      "revisionId": 164841,
+      "timestamp": "2024-11-22T03:29:31Z",
+      "title": "N-Acetylcysteine"
+    },
+    {
+      "exists": true,
+      "pageId": 11345,
+      "requested": "N-Ethylhexedrone",
+      "revisionId": 170013,
+      "timestamp": "2026-01-29T12:03:13Z",
+      "title": "N-Ethylhexedrone"
+    },
+    {
+      "exists": true,
+      "pageId": 9679,
+      "requested": "N-Methylbisfluoromodafinil",
+      "revisionId": 153014,
+      "timestamp": "2022-08-02T19:22:33Z",
+      "title": "N-Methylbisfluoromodafinil"
+    },
+    {
+      "exists": true,
+      "pageId": 13072,
+      "requested": "NEP",
+      "revisionId": 170017,
+      "timestamp": "2026-01-30T10:44:34Z",
+      "title": "NEP"
+    },
+    {
+      "exists": true,
+      "pageId": 9749,
+      "requested": "NM-2-AI",
+      "revisionId": 160521,
+      "timestamp": "2024-04-21T23:46:20Z",
+      "title": "NM-2-AI"
+    },
+    {
+      "exists": true,
+      "pageId": 13065,
+      "requested": "Naloxone",
+      "revisionId": 169886,
+      "timestamp": "2025-11-29T09:40:59Z",
+      "title": "Naloxone"
+    },
+    {
+      "exists": true,
+      "pageId": 4389,
+      "requested": "Nicotine",
+      "revisionId": 170034,
+      "timestamp": "2026-02-04T18:50:12Z",
+      "title": "Nicotine"
+    },
+    {
+      "exists": true,
+      "pageId": 7658,
+      "requested": "Nifoxipam",
+      "revisionId": 152820,
+      "timestamp": "2022-07-27T14:32:05Z",
+      "title": "Nifoxipam"
+    },
+    {
+      "exists": true,
+      "pageId": 162,
+      "requested": "Nitrous",
+      "revisionId": 170324,
+      "timestamp": "2026-10-14T02:11:52Z",
+      "title": "Nitrous"
+    },
+    {
+      "exists": true,
+      "pageId": 1176,
+      "requested": "Nootropic",
+      "revisionId": 167048,
+      "timestamp": "2025-05-10T18:46:34Z",
+      "title": "Nootropic"
+    },
+    {
+      "exists": true,
+      "pageId": 7631,
+      "requested": "O-Desmethyltramadol",
+      "revisionId": 165647,
+      "timestamp": "2025-01-31T19:17:59Z",
+      "title": "O-Desmethyltramadol"
+    },
+    {
+      "exists": true,
+      "pageId": 11194,
+      "requested": "O-PCE",
+      "revisionId": 162111,
+      "timestamp": "2024-05-31T22:43:07Z",
+      "title": "O-PCE"
+    },
+    {
+      "exists": true,
+      "pageId": 9676,
+      "requested": "Omberacetam",
+      "revisionId": 167922,
+      "timestamp": "2025-07-02T14:19:56Z",
+      "title": "Omberacetam"
+    },
+    {
+      "exists": true,
+      "pageId": 1370,
+      "requested": "Opioids",
+      "revisionId": 162420,
+      "timestamp": "2024-06-16T14:13:34Z",
+      "title": "Opioids"
+    },
+    {
+      "exists": false,
+      "pageId": null,
+      "requested": "Oxazepam",
+      "revisionId": null,
+      "timestamp": null,
+      "title": "Oxazepam"
+    },
+    {
+      "exists": true,
+      "pageId": 12180,
+      "requested": "Oxiracetam",
+      "revisionId": 165607,
+      "timestamp": "2025-01-31T00:35:42Z",
+      "title": "Oxiracetam"
+    },
+    {
+      "exists": true,
+      "pageId": 1431,
+      "requested": "Oxycodone",
+      "revisionId": 168767,
+      "timestamp": "2025-09-10T18:08:31Z",
+      "title": "Oxycodone"
+    },
+    {
+      "exists": true,
+      "pageId": 13590,
+      "requested": "Oxymorphone",
+      "revisionId": 165592,
+      "timestamp": "2025-01-30T23:53:25Z",
+      "title": "Oxymorphone"
+    },
+    {
+      "exists": true,
+      "pageId": 14380,
+      "requested": "PARGY-LAD",
+      "revisionId": 154824,
+      "timestamp": "2023-01-11T18:47:42Z",
+      "title": "PARGY-LAD"
+    },
+    {
+      "exists": true,
+      "pageId": 14108,
+      "requested": "PCE",
+      "revisionId": 152723,
+      "timestamp": "2022-07-21T21:36:23Z",
+      "title": "PCE"
+    },
+    {
+      "exists": true,
+      "pageId": 10750,
+      "requested": "PCP",
+      "revisionId": 170317,
+      "timestamp": "2026-10-14T01:47:25Z",
+      "title": "PCP"
+    },
+    {
+      "exists": true,
+      "pageId": 13078,
+      "requested": "PMA",
+      "revisionId": 170332,
+      "timestamp": "2026-10-14T02:52:04Z",
+      "title": "PMA"
+    },
+    {
+      "exists": true,
+      "pageId": 13117,
+      "requested": "PMMA",
+      "revisionId": 170333,
+      "timestamp": "2026-10-14T02:53:01Z",
+      "title": "PMMA"
+    },
+    {
+      "exists": true,
+      "pageId": 10767,
+      "requested": "PRO-LAD",
+      "revisionId": 146504,
+      "timestamp": "2021-05-29T16:35:13Z",
+      "title": "PRO-LAD"
+    },
+    {
+      "exists": true,
+      "pageId": 12428,
+      "requested": "Peganum harmala",
+      "revisionId": 169860,
+      "timestamp": "2025-11-29T04:22:09Z",
+      "title": "Peganum harmala"
+    },
+    {
+      "exists": true,
+      "pageId": 14088,
+      "requested": "Pentedrone",
+      "revisionId": 160950,
+      "timestamp": "2024-05-06T00:26:43Z",
+      "title": "Pentedrone"
+    },
+    {
+      "exists": true,
+      "pageId": 12997,
+      "requested": "Pentobarbital",
+      "revisionId": 160794,
+      "timestamp": "2024-04-30T18:53:02Z",
+      "title": "Pentobarbital"
+    },
+    {
+      "exists": true,
+      "pageId": 13276,
+      "requested": "Pethidine",
+      "revisionId": 160736,
+      "timestamp": "2024-04-29T12:34:38Z",
+      "title": "Pethidine"
+    },
+    {
+      "exists": false,
+      "pageId": null,
+      "requested": "Phenazepam",
+      "revisionId": null,
+      "timestamp": null,
+      "title": "Phenazepam"
+    },
+    {
+      "exists": true,
+      "pageId": 18278,
+      "requested": "Phenethylamine (compound)",
+      "revisionId": 165634,
+      "timestamp": "2025-01-31T18:31:37Z",
+      "title": "Phenethylamine (compound)"
+    },
+    {
+      "exists": true,
+      "pageId": 10439,
+      "requested": "Phenibut",
+      "revisionId": 169375,
+      "timestamp": "2025-11-07T19:57:03Z",
+      "title": "Phenibut"
+    },
+    {
+      "exists": true,
+      "pageId": 13128,
+      "requested": "Phenobarbital",
+      "revisionId": 165577,
+      "timestamp": "2025-01-30T23:18:36Z",
+      "title": "Phenobarbital"
+    },
+    {
+      "exists": true,
+      "pageId": 25731,
+      "requested": "Phentermine",
+      "revisionId": 170065,
+      "timestamp": "2026-02-22T13:42:21Z",
+      "title": "Phentermine"
+    },
+    {
+      "exists": true,
+      "pageId": 14588,
+      "requested": "Phenylpiracetam",
+      "revisionId": 165608,
+      "timestamp": "2025-01-31T00:37:11Z",
+      "title": "Phenylpiracetam"
+    },
+    {
+      "exists": true,
+      "pageId": 11575,
+      "requested": "Piper nigrum (botany)",
+      "revisionId": 143732,
+      "timestamp": "2020-10-03T18:03:03Z",
+      "title": "Piper nigrum (botany)"
+    },
+    {
+      "exists": true,
+      "pageId": 11969,
+      "requested": "Piracetam",
+      "revisionId": 165609,
+      "timestamp": "2025-01-31T00:37:18Z",
+      "title": "Piracetam"
+    },
+    {
+      "exists": true,
+      "pageId": 7713,
+      "requested": "Poppers",
+      "revisionId": 167647,
+      "timestamp": "2025-06-26T13:59:34Z",
+      "title": "Poppers"
+    },
+    {
+      "exists": true,
+      "pageId": 11968,
+      "requested": "Pramiracetam",
+      "revisionId": 165610,
+      "timestamp": "2025-01-31T00:37:26Z",
+      "title": "Pramiracetam"
+    },
+    {
+      "exists": true,
+      "pageId": 9007,
+      "requested": "Pregabalin",
+      "revisionId": 170240,
+      "timestamp": "2026-07-22T06:32:05Z",
+      "title": "Pregabalin"
+    },
+    {
+      "exists": true,
+      "pageId": 7643,
+      "requested": "Prochlorperazine",
+      "revisionId": 160795,
+      "timestamp": "2024-04-30T19:29:06Z",
+      "title": "Prochlorperazine"
+    },
+    {
+      "exists": true,
+      "pageId": 21703,
+      "requested": "Progesterone",
+      "revisionId": 169006,
+      "timestamp": "2025-10-04T22:25:54Z",
+      "title": "Progesterone"
+    },
+    {
+      "exists": true,
+      "pageId": 13694,
+      "requested": "Prolintane",
+      "revisionId": 153448,
+      "timestamp": "2022-09-12T20:42:21Z",
+      "title": "Prolintane"
+    },
+    {
+      "exists": true,
+      "pageId": 15440,
+      "requested": "Promethazine",
+      "revisionId": 170270,
+      "timestamp": "2026-08-15T02:01:08Z",
+      "title": "Promethazine"
+    },
+    {
+      "exists": true,
+      "pageId": 12961,
+      "requested": "Propylhexedrine",
+      "revisionId": 158249,
+      "timestamp": "2023-10-25T21:23:45Z",
+      "title": "Propylhexedrine"
+    },
+    {
+      "exists": true,
+      "pageId": 13384,
+      "requested": "Proscaline",
+      "revisionId": 146531,
+      "timestamp": "2021-05-29T21:01:14Z",
+      "title": "Proscaline"
+    },
+    {
+      "exists": true,
+      "pageId": 12,
+      "requested": "Psilocin",
+      "revisionId": 158972,
+      "timestamp": "2024-01-25T16:45:49Z",
+      "title": "Psilocin"
+    },
+    {
+      "exists": true,
+      "pageId": 12470,
+      "requested": "Psilocybe cubensis",
+      "revisionId": 160434,
+      "timestamp": "2024-04-21T23:10:54Z",
+      "title": "Psilocybe cubensis"
+    },
+    {
+      "exists": true,
+      "pageId": 14354,
+      "requested": "Psilocybin mushrooms",
+      "revisionId": 169882,
+      "timestamp": "2025-11-29T09:40:47Z",
+      "title": "Psilocybin mushrooms"
+    },
+    {
+      "exists": true,
+      "pageId": 7293,
+      "requested": "Psychedelic",
+      "revisionId": 166826,
+      "timestamp": "2025-04-24T20:36:45Z",
+      "title": "Psychedelic"
+    },
+    {
+      "exists": true,
+      "pageId": 7483,
+      "requested": "Pyrazolam",
+      "revisionId": 162371,
+      "timestamp": "2024-06-13T14:15:25Z",
+      "title": "Pyrazolam"
+    },
+    {
+      "exists": true,
+      "pageId": 4499,
+      "requested": "Quetiapine",
+      "revisionId": 164232,
+      "timestamp": "2024-09-23T18:01:22Z",
+      "title": "Quetiapine"
+    },
+    {
+      "exists": true,
+      "pageId": 290,
+      "requested": "RIMA",
+      "revisionId": 160412,
+      "timestamp": "2024-04-21T23:07:04Z",
+      "title": "RIMA"
+    },
+    {
+      "exists": true,
+      "pageId": 11970,
+      "requested": "Racetams",
+      "revisionId": 162989,
+      "timestamp": "2024-07-12T13:47:23Z",
+      "title": "Racetams"
+    },
+    {
+      "exists": true,
+      "pageId": 13264,
+      "requested": "Risperidone",
+      "revisionId": 167932,
+      "timestamp": "2025-07-02T14:24:54Z",
+      "title": "Risperidone"
+    },
+    {
+      "exists": true,
+      "pageId": 21478,
+      "requested": "Rolicyclidine",
+      "revisionId": 158633,
+      "timestamp": "2023-12-11T00:21:18Z",
+      "title": "Rolicyclidine"
+    },
+    {
+      "exists": true,
+      "pageId": 12402,
+      "requested": "SAM-e",
+      "revisionId": 160496,
+      "timestamp": "2024-04-21T23:24:24Z",
+      "title": "SAM-e"
+    },
+    {
+      "exists": true,
+      "pageId": 9815,
+      "requested": "STS-135",
+      "revisionId": 165649,
+      "timestamp": "2025-01-31T19:18:09Z",
+      "title": "STS-135"
+    },
+    {
+      "exists": true,
+      "pageId": 11391,
+      "requested": "Salvia divinorum",
+      "revisionId": 160436,
+      "timestamp": "2024-04-21T23:11:05Z",
+      "title": "Salvia divinorum"
+    },
+    {
+      "exists": true,
+      "pageId": 168,
+      "requested": "Salvinorin A",
+      "revisionId": 167302,
+      "timestamp": "2025-06-06T22:50:59Z",
+      "title": "Salvinorin A"
+    },
+    {
+      "exists": true,
+      "pageId": 12868,
+      "requested": "Salvinorin B methoxymethyl ether",
+      "revisionId": 167928,
+      "timestamp": "2025-07-02T14:22:55Z",
+      "title": "Salvinorin B methoxymethyl ether"
+    },
+    {
+      "exists": true,
+      "pageId": 13071,
+      "requested": "Secobarbital",
+      "revisionId": 165580,
+      "timestamp": "2025-01-30T23:20:55Z",
+      "title": "Secobarbital"
+    },
+    {
+      "exists": true,
+      "pageId": 6423,
+      "requested": "Sedative",
+      "revisionId": 163431,
+      "timestamp": "2024-08-13T22:52:49Z",
+      "title": "Sedative"
+    },
+    {
+      "exists": true,
+      "pageId": 13561,
+      "requested": "Selective serotonin reuptake inhibitor",
+      "revisionId": 162817,
+      "timestamp": "2024-07-02T02:30:30Z",
+      "title": "Selective serotonin reuptake inhibitor"
+    },
+    {
+      "exists": true,
+      "pageId": 5725,
+      "requested": "Serotonergic psychedelic",
+      "revisionId": 159374,
+      "timestamp": "2024-03-10T07:12:32Z",
+      "title": "Serotonergic psychedelic"
+    },
+    {
+      "exists": true,
+      "pageId": 141,
+      "requested": "Serotonin",
+      "revisionId": 160796,
+      "timestamp": "2024-04-30T19:33:50Z",
+      "title": "Serotonin"
+    },
+    {
+      "exists": true,
+      "pageId": 15690,
+      "requested": "Serotonin-norepinephrine reuptake inhibitor",
+      "revisionId": 152984,
+      "timestamp": "2022-08-01T17:09:30Z",
+      "title": "Serotonin-norepinephrine reuptake inhibitor"
+    },
+    {
+      "exists": true,
+      "pageId": 1167,
+      "requested": "Stimulants",
+      "revisionId": 166373,
+      "timestamp": "2025-03-17T18:13:23Z",
+      "title": "Stimulants"
+    },
+    {
+      "exists": true,
+      "pageId": 17635,
+      "requested": "Substituted aminorexes",
+      "revisionId": 144533,
+      "timestamp": "2020-11-07T02:58:00Z",
+      "title": "Substituted aminorexes"
+    },
+    {
+      "exists": true,
+      "pageId": 1170,
+      "requested": "Substituted amphetamines",
+      "revisionId": 165896,
+      "timestamp": "2025-02-15T17:05:33Z",
+      "title": "Substituted amphetamines"
+    },
+    {
+      "exists": true,
+      "pageId": 14208,
+      "requested": "Substituted cathinones",
+      "revisionId": 163623,
+      "timestamp": "2024-08-26T12:06:40Z",
+      "title": "Substituted cathinones"
+    },
+    {
+      "exists": true,
+      "pageId": 164,
+      "requested": "Substituted morphinans",
+      "revisionId": 160420,
+      "timestamp": "2024-04-21T23:08:35Z",
+      "title": "Substituted morphinans"
+    },
+    {
+      "exists": true,
+      "pageId": 16634,
+      "requested": "Substituted phenethylamines",
+      "revisionId": 160409,
+      "timestamp": "2024-04-21T23:05:08Z",
+      "title": "Substituted phenethylamines"
+    },
+    {
+      "exists": true,
+      "pageId": 12876,
+      "requested": "Substituted phenidates",
+      "revisionId": 166624,
+      "timestamp": "2025-04-10T01:10:15Z",
+      "title": "Substituted phenidates"
+    },
+    {
+      "exists": true,
+      "pageId": 1165,
+      "requested": "Substituted tryptamines",
+      "revisionId": 169883,
+      "timestamp": "2025-11-29T09:40:56Z",
+      "title": "Substituted tryptamines"
+    },
+    {
+      "exists": true,
+      "pageId": 13152,
+      "requested": "Sufentanil",
+      "revisionId": 165640,
+      "timestamp": "2025-01-31T18:49:35Z",
+      "title": "Sufentanil"
+    },
+    {
+      "exists": true,
+      "pageId": 11835,
+      "requested": "Synthetic cannabinoid",
+      "revisionId": 170320,
+      "timestamp": "2026-10-14T01:58:23Z",
+      "title": "Synthetic cannabinoid"
+    },
+    {
+      "exists": true,
+      "pageId": 4565,
+      "requested": "THJ-018",
+      "revisionId": 152763,
+      "timestamp": "2022-07-23T01:35:48Z",
+      "title": "THJ-018"
+    },
+    {
+      "exists": true,
+      "pageId": 9254,
+      "requested": "THJ-2201",
+      "revisionId": 152764,
+      "timestamp": "2022-07-23T01:51:21Z",
+      "title": "THJ-2201"
+    },
+    {
+      "exists": true,
+      "pageId": 13701,
+      "requested": "TMA-2",
+      "revisionId": 166916,
+      "timestamp": "2025-05-02T23:58:05Z",
+      "title": "TMA-2"
+    },
+    {
+      "exists": true,
+      "pageId": 13698,
+      "requested": "TMA-6",
+      "revisionId": 152671,
+      "timestamp": "2022-07-19T21:03:40Z",
+      "title": "TMA-6"
+    },
+    {
+      "exists": true,
+      "pageId": 11394,
+      "requested": "Tabernanthe iboga (botany)",
+      "revisionId": 170097,
+      "timestamp": "2026-03-07T17:16:50Z",
+      "title": "Tabernanthe iboga (botany)"
+    },
+    {
+      "exists": true,
+      "pageId": 13185,
+      "requested": "Tapentadol",
+      "revisionId": 167317,
+      "timestamp": "2025-06-09T14:45:51Z",
+      "title": "Tapentadol"
+    },
+    {
+      "exists": true,
+      "pageId": 13075,
+      "requested": "Temazepam",
+      "revisionId": 160941,
+      "timestamp": "2024-05-06T00:09:11Z",
+      "title": "Temazepam"
+    },
+    {
+      "exists": true,
+      "pageId": 22126,
+      "requested": "Tetrahydrocannabihexol",
+      "revisionId": 167946,
+      "timestamp": "2025-07-02T14:37:42Z",
+      "title": "Tetrahydrocannabihexol"
+    },
+    {
+      "exists": true,
+      "pageId": 6171,
+      "requested": "Tetrahydrocannabinol",
+      "revisionId": 166329,
+      "timestamp": "2025-03-16T18:51:20Z",
+      "title": "Tetrahydrocannabinol"
+    },
+    {
+      "exists": true,
+      "pageId": 21957,
+      "requested": "Tetrahydrocannabiphorol",
+      "revisionId": 168114,
+      "timestamp": "2025-07-10T03:14:06Z",
+      "title": "Tetrahydrocannabiphorol"
+    },
+    {
+      "exists": true,
+      "pageId": 23815,
+      "requested": "Tetrahydrocannabutol",
+      "revisionId": 166297,
+      "timestamp": "2025-03-15T17:32:40Z",
+      "title": "Tetrahydrocannabutol"
+    },
+    {
+      "exists": true,
+      "pageId": 13097,
+      "requested": "Theacrine",
+      "revisionId": 160799,
+      "timestamp": "2024-04-30T19:38:17Z",
+      "title": "Theacrine"
+    },
+    {
+      "exists": true,
+      "pageId": 11420,
+      "requested": "Theanine",
+      "revisionId": 166738,
+      "timestamp": "2025-04-17T11:11:26Z",
+      "title": "Theanine"
+    },
+    {
+      "exists": true,
+      "pageId": 7163,
+      "requested": "Thienodiazepines",
+      "revisionId": 164183,
+      "timestamp": "2024-09-19T03:20:03Z",
+      "title": "Thienodiazepines"
+    },
+    {
+      "exists": true,
+      "pageId": 10372,
+      "requested": "Tianeptine",
+      "revisionId": 170103,
+      "timestamp": "2026-03-12T13:56:09Z",
+      "title": "Tianeptine"
+    },
+    {
+      "exists": false,
+      "pageId": null,
+      "requested": "Tilidin",
+      "revisionId": null,
+      "timestamp": null,
+      "title": "Tilidine"
+    },
+    {
+      "exists": true,
+      "pageId": 20106,
+      "requested": "Tizanidine",
+      "revisionId": 165685,
+      "timestamp": "2025-02-02T23:17:55Z",
+      "title": "Tizanidine"
+    },
+    {
+      "exists": true,
+      "pageId": 1511,
+      "requested": "Tramadol",
+      "revisionId": 165646,
+      "timestamp": "2025-01-31T19:17:56Z",
+      "title": "Tramadol"
+    },
+    {
+      "exists": false,
+      "pageId": null,
+      "requested": "Triazolam",
+      "revisionId": null,
+      "timestamp": null,
+      "title": "Triazolam"
+    },
+    {
+      "exists": true,
+      "pageId": 23691,
+      "requested": "Trihexyphenidyl",
+      "revisionId": 170113,
+      "timestamp": "2026-03-17T08:45:21Z",
+      "title": "Trihexyphenidyl"
+    },
+    {
+      "exists": true,
+      "pageId": 1166,
+      "requested": "Tryptamine (compound)",
+      "revisionId": 165630,
+      "timestamp": "2025-01-31T18:21:30Z",
+      "title": "Tryptamine (compound)"
+    },
+    {
+      "exists": true,
+      "pageId": 11443,
+      "requested": "Tyrosine",
+      "revisionId": 162131,
+      "timestamp": "2024-06-02T05:07:23Z",
+      "title": "Tyrosine"
+    },
+    {
+      "exists": true,
+      "pageId": 11741,
+      "requested": "U-47700",
+      "revisionId": 165645,
+      "timestamp": "2025-01-31T19:17:49Z",
+      "title": "U-47700"
+    },
+    {
+      "exists": true,
+      "pageId": 7160,
+      "requested": "Xanthines",
+      "revisionId": 162403,
+      "timestamp": "2024-06-15T13:11:11Z",
+      "title": "Xanthines"
+    },
+    {
+      "exists": true,
+      "pageId": 10300,
+      "requested": "Zolpidem",
+      "revisionId": 170102,
+      "timestamp": "2026-03-12T13:01:42Z",
+      "title": "Zolpidem"
+    },
+    {
+      "exists": true,
+      "pageId": 7634,
+      "requested": "Zopiclone",
+      "revisionId": 170106,
+      "timestamp": "2026-03-17T00:38:37Z",
+      "title": "Zopiclone"
+    },
+    {
+      "exists": true,
+      "pageId": 15,
+      "requested": "ΑMT",
+      "revisionId": 170315,
+      "timestamp": "2026-10-14T01:38:52Z",
+      "title": "ΑMT"
+    },
+    {
+      "exists": true,
+      "pageId": 10807,
+      "requested": "Βk-2C-B",
+      "revisionId": 163529,
+      "timestamp": "2024-08-18T09:49:34Z",
+      "title": "Βk-2C-B"
+    },
+    {
+      "exists": true,
+      "pageId": 23814,
+      "requested": "Δ-10-Tetrahydrocannabinol",
+      "revisionId": 166298,
+      "timestamp": "2025-03-15T17:32:57Z",
+      "title": "Δ-10-Tetrahydrocannabinol"
+    },
+    {
+      "exists": true,
+      "pageId": 23823,
+      "requested": "Δ-11-Tetrahydrocannabinol",
+      "revisionId": 166325,
+      "timestamp": "2025-03-16T18:35:23Z",
+      "title": "Δ-11-Tetrahydrocannabinol"
+    },
+    {
+      "exists": true,
+      "pageId": 23813,
+      "requested": "Δ-8-Tetrahydrocannabinol",
+      "revisionId": 166301,
+      "timestamp": "2025-03-15T17:50:19Z",
+      "title": "Δ-8-Tetrahydrocannabinol"
+    }
+  ]
+}
