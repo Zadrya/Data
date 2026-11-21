@@ -12,3 +12,6 @@ __pycache__/
 .coverage
 dist/
 .claude/worktrees/
+# Leftovers of an interrupted fetch into sources/api (ADR 2).
+/sources/.*.new-*
+/sources/.*.old-*

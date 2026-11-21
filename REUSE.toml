@@ -21,6 +21,15 @@ SPDX-FileCopyrightText = [
 ]
 SPDX-License-Identifier = "GPL-3.0-or-later AND CC-BY-SA-4.0 AND CC-BY-4.0"
 
+# Raw snapshot of the PsychonautWiki API and wiki fetched on 2026-11-17, stored
+# byte for byte: text under CC BY-SA 4.0 and semantic data under CC BY 4.0.
+# See NOTICE and DATA_LICENSES.md.
+[[annotations]]
+path = "sources/api/**"
+precedence = "override"
+SPDX-FileCopyrightText = "PsychonautWiki contributors"
+SPDX-License-Identifier = "CC-BY-SA-4.0 AND CC-BY-4.0"
+
 # Recorded answers of the PsychonautWiki API and wiki, trimmed, used as test
 # fixtures: text under CC BY-SA 4.0 and semantic data under CC BY 4.0.
 [[annotations]]
