@@ -44,4 +44,9 @@ the terms.
    the snapshot itself. tests/fixtures/api/ holds a few recorded answers,
    trimmed, as test fixtures.
 
+The dataset this repository builds (dataset/) is derived from the inputs
+above and is licensed CC BY-SA 4.0 as a whole
+(https://creativecommons.org/licenses/by-sa/4.0/), with the attribution
+listed inside the file. See docs/adr/0009-dataset-license.md.
+
 The full license texts are in LICENSES/.
