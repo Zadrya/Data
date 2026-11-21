@@ -32,17 +32,22 @@ the terms.
    Text:          CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
    Semantic data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
-3. PsychonautWiki API and wiki (planned inputs, no snapshot committed yet)
+3. PsychonautWiki API and wiki, raw snapshot
 
-   The fetch command reads two services of PsychonautWiki. Their content is
-   the PsychonautWiki content of point 2, under the same licenses.
+   Files:       sources/api/graphql.json, sources/api/mediawiki.json,
+                sources/api/snapshot.json (stored byte for byte)
    GraphQL API: https://api.psychonautwiki.org/ (substance data)
    Wiki API:    https://psychonautwiki.org/w/api.php (whether a page exists,
                 its title and its last revision; no page text)
-   A snapshot of their answers is not part of this repository yet. When one
-   is added, its fetch date and the revision of every page are recorded in
-   the snapshot itself. tests/fixtures/api/ holds a few recorded answers,
-   trimmed, as test fixtures.
+   Fetched on:  2026-11-17, by zadrya-data fetch (dataset-builder/0.1.0)
+   SHA-256:     graphql.json   d3a4823953c813f48f85c45ad4e6e16817d674798f9fb8c066aaf520f80dc64e
+                mediawiki.json f8ff8b76b191daec12544517a1f038784653ced5d2d0e13ad9cdb09e728ae915
+                snapshot.json  4512dda3df3e85334692e2b1079d65ef7de3d0b35b558195b6912017fdfcee23
+   Revisions:   the id and timestamp of the last revision of every page are
+                in mediawiki.json; the exact query is in snapshot.json.
+   License:     the PsychonautWiki content of point 2, under the same
+                licenses. tests/fixtures/api/ holds a few recorded answers,
+                trimmed, as test fixtures.
 
 The dataset this repository builds (dataset/) is derived from the inputs
 above and is licensed CC BY-SA 4.0 as a whole

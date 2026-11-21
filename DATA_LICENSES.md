@@ -34,7 +34,7 @@ The substance information in the base file was written by the contributors of [P
 
 Both licenses require attribution, which the dataset carries in its `attribution` list and the release manifest repeats. CC BY-SA 4.0 also requires that adapted text is shared under the same license.
 
-### PsychonautWiki API and wiki (planned inputs)
+### PsychonautWiki API and wiki: `sources/api/`
 
 `zadrya-data fetch` reads two services, and nothing else in this repository uses the network:
 
@@ -45,7 +45,17 @@ Both licenses require attribution, which the dataset carries in its `attribution
 
 Their content is PsychonautWiki content under the licenses in the table above: text (for example the `summary` of the API) under CC BY-SA 4.0, semantic data under CC BY 4.0.
 
-No snapshot of these services is committed yet: the first one lands together with the first dataset, once the license of the derived data is decided (see "Open questions"). A snapshot records its own provenance: the endpoints, the exact query, the fetch date, and the last revision of every page. Until then the only data from these services in the repository is [`tests/fixtures/api/`](tests/fixtures/api): a few recorded answers, trimmed to seven substances and eight page lookups, annotated `CC-BY-SA-4.0 AND CC-BY-4.0` in `REUSE.toml`.
+The snapshot fetched on 2026-11-17 is committed in [`sources/api/`](sources/api), stored byte for byte, and is the input of the dataset build:
+
+| File | SHA-256 |
+| --- | --- |
+| [`graphql.json`](sources/api/graphql.json) | `d3a4823953c813f48f85c45ad4e6e16817d674798f9fb8c066aaf520f80dc64e` |
+| [`mediawiki.json`](sources/api/mediawiki.json) | `f8ff8b76b191daec12544517a1f038784653ced5d2d0e13ad9cdb09e728ae915` |
+| [`snapshot.json`](sources/api/snapshot.json) | `4512dda3df3e85334692e2b1079d65ef7de3d0b35b558195b6912017fdfcee23` |
+
+The snapshot records its own provenance: `snapshot.json` holds the endpoints, the exact query, the client name, the fetch date and the SHA-256 of the other two files, and `mediawiki.json` the id and timestamp of the last revision of every page (382 titles, 9 pages missing, 1 redirect). `load_snapshot` checks that the three files belong together, and `tests/test_api_snapshot.py` pins the three hashes, so the snapshot can never drift silently. `.gitattributes` turns off line ending conversion under `sources/`. The snapshot is annotated `CC-BY-SA-4.0 AND CC-BY-4.0` in `REUSE.toml`.
+
+[`tests/fixtures/api/`](tests/fixtures/api) holds a few recorded answers, trimmed to seven substances and eight page lookups, as test fixtures, with the same annotation.
 
 ## Derived data
 
