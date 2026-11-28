@@ -30,6 +30,18 @@ precedence = "override"
 SPDX-FileCopyrightText = "PsychonautWiki contributors"
 SPDX-License-Identifier = "CC-BY-SA-4.0 AND CC-BY-4.0"
 
+# The built dataset is licensed CC BY-SA 4.0 as a whole, with the attribution
+# listed inside the file (owner's decision of 2026-11-20, ADR 9).
+[[annotations]]
+path = "dataset/**"
+precedence = "override"
+SPDX-FileCopyrightText = [
+  "PsychonautWiki contributors",
+  "Isaak Hanimann",
+  "Zadrya contributors",
+]
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
 # Recorded answers of the PsychonautWiki API and wiki, trimmed, used as test
 # fixtures: text under CC BY-SA 4.0 and semantic data under CC BY 4.0.
 [[annotations]]
