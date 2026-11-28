@@ -31,7 +31,9 @@ SPDX-FileCopyrightText = "PsychonautWiki contributors"
 SPDX-License-Identifier = "CC-BY-SA-4.0 AND CC-BY-4.0"
 
 # The built dataset is licensed CC BY-SA 4.0 as a whole, with the attribution
-# listed inside the file (owner's decision of 2026-11-20, ADR 9).
+# listed inside the file (owner's decision of 2026-11-20, ADR 9), and in addition
+# GPL-3.0-or-later for the selection and arrangement taken from the base file
+# (decided on 2026-11-28, delegated by the owner, ADR 9).
 [[annotations]]
 path = "dataset/**"
 precedence = "override"
@@ -40,7 +42,7 @@ SPDX-FileCopyrightText = [
   "Isaak Hanimann",
   "Zadrya contributors",
 ]
-SPDX-License-Identifier = "CC-BY-SA-4.0"
+SPDX-License-Identifier = "CC-BY-SA-4.0 AND GPL-3.0-or-later"
 
 # Recorded answers of the PsychonautWiki API and wiki, trimmed, used as test
 # fixtures: text under CC BY-SA 4.0 and semantic data under CC BY 4.0.

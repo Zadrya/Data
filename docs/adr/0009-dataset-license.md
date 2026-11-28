@@ -22,7 +22,7 @@ The owner decided on 2026-11-20:
 
 > The built dataset is licensed CC BY-SA 4.0 as a whole, with attribution. The possibility that some text descends from "Disregard Everything I Say" (CC BY-NC-SA) stays recorded as a known open risk, not resolved.
 
-`dataset/**` is annotated `CC-BY-SA-4.0` in `REUSE.toml`, with the PsychonautWiki contributors, Isaak Hanimann and the Zadrya contributors as copyright holders. The raw snapshot in `sources/api/` keeps the licenses of what it holds, `CC-BY-SA-4.0 AND CC-BY-4.0`, like the recorded test answers in `tests/fixtures/api/`. The license texts are in `LICENSES/`.
+`dataset/**` was annotated `CC-BY-SA-4.0` in `REUSE.toml` (since 2026-11-28 `CC-BY-SA-4.0 AND GPL-3.0-or-later`, see "The GPL terms of the base file's curation" below), with the PsychonautWiki contributors, Isaak Hanimann and the Zadrya contributors as copyright holders. The raw snapshot in `sources/api/` keeps the licenses of what it holds, `CC-BY-SA-4.0 AND CC-BY-4.0`, like the recorded test answers in `tests/fixtures/api/`. The license texts are in `LICENSES/`.
 
 ### Why CC BY-SA 4.0 for the whole
 
@@ -62,13 +62,26 @@ This is recorded, not resolved. What triggers action:
 
 The action is the same in both cases: remove the affected text from the dataset in a new dataset version, through a reviewed pull request, and record the case in `DATA_LICENSES.md`. A published release is never edited (ADR 6), so removal is always a new version. Semantic data is not affected by this risk: the page puts it under CC BY 4.0 regardless of where the article text came from.
 
-### Raised while recording this decision, for the owner
+### The GPL terms of the base file's curation
 
-The base file comes from a repository under GPL-3.0-or-later, and its annotation in `REUSE.toml` is `GPL-3.0-or-later AND CC-BY-SA-4.0 AND CC-BY-4.0`. If the selection and arrangement that Isaak Hanimann added to the PsychonautWiki content is itself protected and licensed only under the GPL, a compilation derived from it would carry GPL terms that CC BY-SA 4.0 does not satisfy (CC BY-SA 4.0 is one-way compatible with GPLv3, from BY-SA to GPL, not the reverse). The owner's decision does not address this case. It is recorded as open question 3 in `DATA_LICENSES.md` so that it is not lost; recording it decides nothing, and it stays open until the owner closes it.
+Raised while recording the decision above: the base file comes from a repository under GPL-3.0-or-later, and its annotation in `REUSE.toml` is `GPL-3.0-or-later AND CC-BY-SA-4.0 AND CC-BY-4.0`. If the selection and arrangement that Isaak Hanimann added to the PsychonautWiki content is itself protected and licensed only under the GPL, a compilation derived from it would carry GPL terms that CC BY-SA 4.0 does not satisfy (CC BY-SA 4.0 is one-way compatible with GPLv3, from BY-SA to GPL, not the reverse). The decision of 2026-11-20 did not address this case, and it was recorded as open question 3 in `DATA_LICENSES.md`.
+
+**Decided on 2026-11-28 (delegated by the owner): the conservative reading.** The selection and arrangement of the base file may carry GPL-3.0 terms, so the dataset is distributed under CC BY-SA 4.0 and, in addition, under GPL-3.0-or-later for whatever the base file's curation contributes. `dataset/**` is annotated `CC-BY-SA-4.0 AND GPL-3.0-or-later` in `REUSE.toml`: a reuser of the dataset as a whole must meet both licenses, CC BY-SA 4.0 for the PsychonautWiki content and GPL-3.0-or-later for the curation that comes from the base file.
+
+The reasoning:
+
+- **Nothing is known that rules the GPL out.** The repository of the base file states GPL-3.0-or-later and says nothing separate about `Substances.json`. When the terms of an input are uncertain, the reading that asks more of reusers is the one that cannot be wrong against its author.
+- **The two licenses can be met together.** CC BY-SA 4.0 is one-way compatible with GPLv3: Creative Commons lists GPLv3 as a compatible license for BY-SA 4.0 adaptations, so the share-alike text can be shared under GPLv3 terms. CC BY 4.0 lets the semantic data be shared under the adapter's own terms with attribution, GPLv3 included. A reuser can therefore satisfy both by sharing an adaptation of the whole under GPL-3.0-or-later, keeping the attribution.
+- **It costs Zadrya nothing.** The app that ships the dataset is GPL-3.0-or-later anyway, so the bundled dataset already travels under GPL terms.
+- **The bytes do not change.** The dataset does not state its own license (see "Consequences"), and its `attribution` already names the base file with `GPL-3.0-or-later`. `dataset/substances.json` stays 1.0.0, byte for byte; only `REUSE.toml`, `NOTICE` and `DATA_LICENSES.md` change.
+
+**This choice restricts reuse more than CC BY-SA 4.0 alone.** Someone who wants the dataset under CC BY-SA 4.0 only, for example to combine it with material whose license is compatible with CC BY-SA but not with the GPL, cannot rely on this repository's terms for the curation of the base file. The semantic data stays available under CC BY 4.0, and the text under CC BY-SA 4.0, from PsychonautWiki itself.
+
+**It can be relaxed later.** If Isaak Hanimann confirms that the base file, or its selection and arrangement, is not under the GPL (or licenses it under terms compatible with CC BY-SA 4.0), the GPL part can be dropped: change the annotation of `dataset/**` back to `CC-BY-SA-4.0` and update `NOTICE` and `DATA_LICENSES.md` in a reviewed pull request, with the confirmation recorded there. Dropping the GPL part does not touch the dataset bytes, so it needs no new dataset version unless the attribution changes.
 
 ## Consequences
 
 - The first snapshot (`sources/api/`) and the first dataset (`dataset/substances.json`) can be committed. They land in one pull request that stays open for the owner's review.
 - The dataset file does not state its own license: the schema (ADR 1) has `attribution` and no license field. The license is recorded in `REUSE.toml`, `NOTICE` and `DATA_LICENSES.md`. Release notes and the app's about screen should name it; adding a field to the file would be a schema change.
-- Reusers of the dataset must keep the attribution and share adaptations under CC BY-SA 4.0.
+- Reusers of the dataset must keep the attribution and meet both CC BY-SA 4.0 and GPL-3.0-or-later (`CC-BY-SA-4.0 AND GPL-3.0-or-later`); sharing an adaptation under GPL-3.0-or-later with the attribution satisfies both.
 - Any text found to come from an NC source is removed in a new version, never relicensed.
