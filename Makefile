@@ -43,7 +43,8 @@ dataset-reproducible: ## Check that the committed dataset equals a fresh build f
 	@tmp="$$(mktemp -d)"; trap 'rm -rf "$$tmp"' EXIT; \
 	version="$$(uv run --locked python -c 'import json; print(json.load(open("dataset/substances.json", encoding="utf-8"))["datasetVersion"])')" \
 	  || { echo "error: cannot read datasetVersion from dataset/substances.json" >&2; exit 1; }; \
-	uv run --locked zadrya-data build --dataset-version "$$version" --output "$$tmp/substances.json" >/dev/null \
+	uv run --locked zadrya-data build --dataset-version "$$version" \
+	  --base sources/base/Substances.json --snapshot sources/api --output "$$tmp/substances.json" >/dev/null \
 	  || { echo "error: the committed inputs do not build" >&2; exit 1; }; \
 	if cmp -s dataset/substances.json "$$tmp/substances.json"; then \
 	  echo "dataset/substances.json is a fresh build of the committed inputs ($$version)"; \
