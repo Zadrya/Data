@@ -64,7 +64,8 @@ The dataset this repository builds, `dataset/substances.json`, is derived from t
 | | |
 | --- | --- |
 | File here | `dataset/**` |
-| License | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), for the dataset as a whole |
+| License | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), for the dataset as a whole, and in addition [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html) for the selection and arrangement taken from the base file |
+| SPDX expression | `CC-BY-SA-4.0 AND GPL-3.0-or-later` |
 | Copyright | PsychonautWiki contributors, Isaak Hanimann, Zadrya contributors |
 | Attribution | the `attribution` list inside the file, repeated by the release manifest |
 
@@ -76,7 +77,9 @@ CC BY-SA 4.0 covers the share-alike text, and CC BY 4.0 lets the semantic data b
 | PsychonautWiki contributors (semantic data) | `CC-BY-4.0` |
 | PsychonautWiki Journal v11.11, Isaak Hanimann | `GPL-3.0-or-later` |
 
-`REUSE.toml` annotates `dataset/**` as `CC-BY-SA-4.0` together with the first dataset file, so that no file ever falls back to the default annotation for code. Open question 1 below stays a known risk of this decision.
+The GPL part was decided on 2026-11-28, delegated by the owner, as the conservative reading of open question 3 below: the curation of the base file may carry GPL-3.0 terms. A reuser of the dataset as a whole meets both licenses; because CC BY-SA 4.0 is one-way compatible with GPLv3 and CC BY 4.0 allows any terms with attribution, sharing an adaptation under GPL-3.0-or-later with the attribution satisfies both. This restricts reuse more than CC BY-SA 4.0 alone, and can be relaxed if Isaak Hanimann confirms that the base file is not under the GPL ([ADR 9](docs/adr/0009-dataset-license.md)). The dataset bytes do not state their own license, so this decision did not change them.
+
+`REUSE.toml` annotates `dataset/**` as `CC-BY-SA-4.0 AND GPL-3.0-or-later`, so that no file ever falls back to the default annotation for code. Open question 1 below stays a known risk of this decision.
 
 ## Open questions
 
@@ -84,4 +87,4 @@ These are recorded as facts to resolve, not as decisions.
 
 1. **Known open risk: text that may descend from "Disregard Everything I Say".** The [Copyrights](https://psychonautwiki.org/wiki/Copyrights) page says: "Original articles from "Disregard Everything I Say" are probably licensed for any purpose other than commercial use: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)". It also says: "Personal experience report stories and personal user information, not including semantic data, are subject to their owner's copyright" and "File contributions, including, but not limited to images, are subject to their owner's copyright; additional terms may apply". Whether any summary or safer use text in the base file descends from those original articles is not established. The base file has no key that holds experience reports or files. The owner's decision of 2026-11-20 keeps this as a known open risk, not resolved ([ADR 9](docs/adr/0009-dataset-license.md)). What triggers action: a takedown request about any text of the dataset, or a confirmed NC origin of any text. The action is to remove the affected text in a new dataset version, through a reviewed pull request, and to record the case here.
 2. **License of the derived dataset.** Resolved on 2026-11-20: CC BY-SA 4.0 for the dataset as a whole, with attribution (see "Derived data" and [ADR 9](docs/adr/0009-dataset-license.md)).
-3. **GPL terms of the base file's curation.** Raised while recording the decision above and not addressed by it. The base file comes from a GPL-3.0-or-later repository. If the selection and arrangement that Isaak Hanimann added to the PsychonautWiki content is protected and licensed only under the GPL, a compilation derived from it would carry GPL terms that CC BY-SA 4.0 does not satisfy (CC BY-SA 4.0 is one-way compatible with GPLv3, not the reverse). The owner closes or confirms this.
+3. **GPL terms of the base file's curation.** Resolved on 2026-11-28, delegated by the owner: the conservative reading, the dataset is also licensed GPL-3.0-or-later for the curation of the base file (see "Derived data" and [ADR 9](docs/adr/0009-dataset-license.md)).

@@ -52,6 +52,9 @@ the terms.
 The dataset this repository builds (dataset/) is derived from the inputs
 above and is licensed CC BY-SA 4.0 as a whole
 (https://creativecommons.org/licenses/by-sa/4.0/), with the attribution
-listed inside the file. See docs/adr/0009-dataset-license.md.
+listed inside the file, and in addition GPL-3.0-or-later
+(https://www.gnu.org/licenses/gpl-3.0.html) for the selection and
+arrangement it takes from the base file of point 1. SPDX expression:
+CC-BY-SA-4.0 AND GPL-3.0-or-later. See docs/adr/0009-dataset-license.md.
 
 The full license texts are in LICENSES/.
