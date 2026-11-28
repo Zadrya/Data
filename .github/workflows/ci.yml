@@ -56,3 +56,5 @@ jobs:
         run: uv sync --locked
       - name: Test
         run: make test
+      - name: Dataset reproducible
+        run: make dataset-reproducible
