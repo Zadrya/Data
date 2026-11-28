@@ -69,6 +69,8 @@ Answers of the services, snapshot files and the base file are all read through `
 
 The first real snapshot is committed together with the first dataset, once the owner has decided the license of the derived data. Tests use a few recorded answers, trimmed, under `tests/fixtures/api/`, with the PsychonautWiki licenses in `REUSE.toml`.
 
+The hold is lifted by ADR 9.
+
 ## Consequences
 
 - Builds are offline and reproducible from a snapshot directory; only `fetch` can fail because of the network.
