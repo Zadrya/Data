@@ -9,7 +9,7 @@ SHELL := bash
 BASE ?= origin/main
 COMMITLINT := npx --yes --package @commitlint/cli@21.2.4 -- commitlint
 
-.PHONY: help setup check ci lint licenses test authorship commitlint commitlint-message commitlint-title
+.PHONY: help setup check ci lint licenses test dataset-reproducible authorship commitlint commitlint-message commitlint-title
 
 help: ## List the targets
 	@grep -E '^[a-z-]+:.*## ' $(MAKEFILE_LIST) | awk -F ':.*## ' '{printf "  %-20s %s\n", $$1, $$2}'
@@ -17,7 +17,7 @@ help: ## List the targets
 setup: ## Install the git hooks in this clone
 	lefthook install
 
-check: lint licenses test ## Fast checks, run before every commit
+check: lint licenses test dataset-reproducible ## Fast checks, run before every commit
 
 ci: check authorship commitlint ## Everything CI runs, run before opening a pull request
 
@@ -38,6 +38,20 @@ test: ## Run the tests
 	scripts/test-hooks.sh
 	scripts/test-hooks-isolation.sh
 	uv run --locked pytest
+
+dataset-reproducible: ## Check that the committed dataset equals a fresh build from the committed inputs
+	@tmp="$$(mktemp -d)"; trap 'rm -rf "$$tmp"' EXIT; \
+	version="$$(uv run --locked python -c 'import json; print(json.load(open("dataset/substances.json", encoding="utf-8"))["datasetVersion"])')" \
+	  || { echo "error: cannot read datasetVersion from dataset/substances.json" >&2; exit 1; }; \
+	uv run --locked zadrya-data build --dataset-version "$$version" --output "$$tmp/substances.json" >/dev/null \
+	  || { echo "error: the committed inputs do not build" >&2; exit 1; }; \
+	if cmp -s dataset/substances.json "$$tmp/substances.json"; then \
+	  echo "dataset/substances.json is a fresh build of the committed inputs ($$version)"; \
+	else \
+	  echo "error: dataset/substances.json differs from a fresh build of the committed inputs;" \
+	    "rebuild it with: uv run zadrya-data build --dataset-version $$version" >&2; \
+	  exit 1; \
+	fi
 
 authorship: ## Check author, committer and attribution lines of BASE..HEAD
 	scripts/check-authorship.sh $(BASE)..HEAD
