@@ -1,6 +1,6 @@
 # 3. Dataset signature
 
-- Status: accepted. One decision is pending with the owner: whether the manifest gets its own signature (see "Signing the manifest: owner decision pending"). The default is three assets, as the spec says.
+- Status: accepted. The manifest stays unsigned, decided on 2026-11-28, delegated by the owner (see "Signing the manifest: decided").
 - Date: 2026-11-16
 
 ## Context
@@ -72,9 +72,15 @@ Two limits do not depend on the manifest at all:
 
 `VerifiedRelease` reflects this: `dataset_version` and `schema_version` are read from the signed bytes, and the manifest value is named `unsigned_min_app_version`. The date is not exposed.
 
-### Signing the manifest: owner decision pending
+### Signing the manifest: decided
 
-**Status: pending. The default, and what is implemented, is three assets as the spec says.** Both positions are recorded so that the owner can decide.
+**Decided on 2026-11-28 (delegated by the owner): the manifest stays unsigned, and a release is the three assets the spec names.** The reasoning:
+
+- **The signature already covers what decides trust.** It covers `substances.json`, which itself carries `schemaVersion` and `datasetVersion`; the app reads both from the signed bytes, and step 4 refuses a manifest whose copies differ.
+- **The one value the app takes from the manifest can only refuse.** `minAppVersion` exists only in the unsigned manifest, and by the rules of "What the app must do in either case" it can only add a refusal, never accept a release. An attacker who edits it can make apps refuse a good update (which deleting a file achieves anyway) or let an older app within the same schema major version accept a dataset the owner signed. Neither makes the app accept anything the owner did not sign.
+- **It can be added later without breaking the app.** A signature file that an app does not know about is ignored: the verifier asks for each asset by its name and never lists the assets of a release. Checked against the code on 2026-11-28: `download_release` (`release_download.py`) requests exactly `ASSET_NAMES` by URL, `verify <dir>` reads exactly `RELEASE_FILES` (`cli.py`), and the release workflow publishes the three files by name. `test_verify_release_downloads_and_accepts_a_published_release` checks that only the three assets are requested, and `test_verify_ignores_a_file_it_does_not_know` that a directory with an extra `manifest.json.sig` is still accepted. The app has no download code yet; it must follow the same rule (see the next section), so that a `manifest.json.sig` published later is ignored by every app that predates it, and a later app can require it from the release that first ships it.
+
+The two positions that were weighed are kept below, because they describe what adding the signature later would take.
 
 **Keep three assets (the security review's assessment, and the default).**
 
@@ -100,6 +106,7 @@ These rules hold with or without a signed manifest, and no file format can enfor
 - **No downgrade.** The app refuses a downloaded dataset whose `datasetVersion` is lower than the active one, and also lower than the bundled one, using the version inside the signed bytes and not the one in the manifest. "Restore the bundled dataset" is the only way back.
 - **Versions are compared as numbers.** `datasetVersion` and `schemaVersion` are compared as semantic versions, component by component as integers (`1.10.0` is higher than `1.9.0`), never as text. The schema allows only `MAJOR.MINOR.PATCH` without pre-release or build parts, so there is no other rule to implement.
 - **`date` is display only.** No decision depends on it.
+- **Assets by name.** The app downloads each of the three assets by its name and never lists the assets of a release or requires the list to be exactly three, so that an asset added later (such as `manifest.json.sig`) is ignored by apps that do not know it.
 - **Length before verification.** The app checks that the decoded signature is exactly 64 bytes before it calls the Dart verifier, which throws `StateError` on another length instead of returning false.
 - **Every exception is a rejection.** Any error from decoding, hashing, parsing, validating or verifying means the release is not accepted and the active dataset stays.
 - **No small-order keys.** The app refuses to pin, and refuses to verify with, a public key that is one of the eight points of small order (the fourteen encodings in `tests/test_signing.py`), as `zadrya_data.signing` does.
