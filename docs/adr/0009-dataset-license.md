@@ -56,7 +56,7 @@ The action is the same in both cases: remove the affected text from the dataset 
 
 ### Raised while recording this decision, for the owner
 
-The base file comes from a repository under GPL-3.0-or-later, and its annotation in `REUSE.toml` is `GPL-3.0-or-later AND CC-BY-SA-4.0 AND CC-BY-4.0`. If the selection and arrangement that Isaak Hanimann added to the PsychonautWiki content is itself protected and licensed only under the GPL, a compilation derived from it would carry GPL terms that CC BY-SA 4.0 does not satisfy (CC BY-SA 4.0 is one-way compatible with GPLv3, from BY-SA to GPL, not the reverse). The owner's decision does not address this case. It is recorded as open question 3 in `DATA_LICENSES.md`, as the most conservative option, until the owner closes it.
+The base file comes from a repository under GPL-3.0-or-later, and its annotation in `REUSE.toml` is `GPL-3.0-or-later AND CC-BY-SA-4.0 AND CC-BY-4.0`. If the selection and arrangement that Isaak Hanimann added to the PsychonautWiki content is itself protected and licensed only under the GPL, a compilation derived from it would carry GPL terms that CC BY-SA 4.0 does not satisfy (CC BY-SA 4.0 is one-way compatible with GPLv3, from BY-SA to GPL, not the reverse). The owner's decision does not address this case. It is recorded as open question 3 in `DATA_LICENSES.md` so that it is not lost; recording it decides nothing, and it stays open until the owner closes it.
 
 ## Consequences
 
