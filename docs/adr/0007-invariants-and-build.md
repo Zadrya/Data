@@ -51,11 +51,11 @@ Names are compared by one **name key**, the rule of ADR 4: format characters (Un
 - **Report.** `--report PATH` writes the normalization report as tab-separated text: a header, then one finding per line (`kind`, `substance`, `route`, `detail`), with backslash, tab and line breaks escaped. One line per finding gives the dataset pull request a readable diff of the report too. It is staged and renamed together with the dataset, as above.
 - **Attribution.** Three entries, from `DATA_LICENSES.md`: PsychonautWiki contributors for the text (`CC-BY-SA-4.0`) and for the semantic data (`CC-BY-4.0`), both pointing to the wiki's Copyrights page, and PsychonautWiki Journal v11.11 by Isaak Hanimann (`GPL-3.0-or-later`), the base file. **Proposed: the owner confirms the wording when deciding the license of the derived dataset**, which is still open (`DATA_LICENSES.md`, "Open questions"). The attribution sits inside the signed bytes and the manifest repeats it, so a change is a new dataset version.
 
-No dataset is committed with this change: the first `dataset/substances.json` lands in its own pull request, after the owner's license decision.
+No dataset is committed with this change: the first `dataset/substances.json` lands in its own pull request, after the owner's license decision. The hold is lifted by ADR 9.
 
 ## Consequences
 
 - A collision of names or aliases that normalization lets through stops the build instead of reaching the app.
 - A rule here can repeat a rule of normalization. That is the point: the two are written separately, so a mistake has to be made twice to ship.
 - A new cross-field rule needs a failing case and passes the mutation check, as the schema fixtures do.
-- Building with the defaults writes `dataset/substances.json` in the working tree. It must not be committed before the owner's license decision; the release workflow only ever signs the committed file (ADR 6).
+- Building with the defaults writes `dataset/substances.json` in the working tree. It must not be committed before the owner's license decision; the release workflow only ever signs the committed file (ADR 6). The hold is lifted by ADR 9.
