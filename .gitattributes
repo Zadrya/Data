@@ -2,3 +2,6 @@
 # Vendored inputs are stored byte for byte: no line ending conversion, on any
 # platform. A test pins the SHA-256 of the base file.
 sources/** -text linguist-vendored
+# Pinned public keys are pinned by hash too, and the loader rejects carriage
+# returns: no line ending conversion either.
+keys/*.pem -text
