@@ -1,6 +1,6 @@
 # 7. Dataset invariants and the build command
 
-- Status: proposed
+- Status: accepted (its one proposed item, the attribution wording, was decided on 2026-11-28, delegated by the owner; see ADR 9)
 - Date: 2026-11-20
 
 ## Context
