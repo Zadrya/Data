@@ -1,6 +1,6 @@
 # 5. Normalization of tolerance, cross tolerance and interactions
 
-- Status: proposed
+- Status: accepted (with the owner's approval of dataset 1.0.0 on 2026-11-28 (#21, #22), which confirmed its tables and group membership)
 - Date: 2026-11-17
 
 ## Context
@@ -133,17 +133,25 @@ Reference cases in `tests/fixtures/normalize/` (`tolerance-*`, `cross-tolerance-
 ## Consequences
 
 - The dataset gets 842 interaction targets that the sources do not state in that direction. Each is a finding, so the dataset review sees them.
-- The tables `TOKEN_TO_GROUP`, `NAME_TO_GROUP` and `GROUPS` are hand-maintained. A new token is dropped and reported, and a new class name becomes `other` and is reported, until someone adds it.
+- The tables `TOKEN_TO_GROUP`, `NAME_TO_GROUP` and `GROUPS` are hand-maintained and were confirmed with the owner's approval of dataset 1.0.0 on 2026-11-28 (#21, #22); a change to them is reviewed in a dataset pull request. A new token is dropped and reported, and a new class name becomes `other` and is reported, until someone adds it.
 - Groups that depend on API classes miss a substance the API does not have, or whose API classes are incomplete. The searches above found five such substances (Chlordiazepoxide, Cinolazepam, Tilidin, Ethylone, Mexedrone), now named; a new one appears only as a missing member, which no finding reports. The dataset review should look at the members of each group.
 - Membership follows the categories of the base file, which are broad: `stimulants` holds Caffeine, Nicotine, Theacrine, Tyrosine, Oxiracetam, Phenylpiracetam, Benzydamine, Apomorphine and the modafinil family; `depressants` holds Bromantane, Clonidine, Datura, Ibogaine, Nicotine and Salvinorin A; `opioids` holds Naloxone (an antagonist) and Ibogaine; `psychedelics` holds Buspirone and Efavirenz. These follow the data and lean alarmist.
 
-## Open questions for the owner
+## Questions resolved by the review of dataset 1.0.0
 
-1. **Judgement calls in group membership**, each written in the code: βk-2C-B in `2c-x`; Desomorphine in `depressants`; Progesterone in `hormonal-birth-control`; Carisoprodol, Diazepam and Flunitrazepam as `cyp2c19-substrates`; Tianeptine as a tricyclic; αMT, PMA, PMMA, Bromo-DragonFLY and 2C-T-7 as MAOIs; MCPP, NM-2-AI, Ethylone, Mexedrone and Tramadol as serotonin releasers; Diphenhydramine and Promethazine as the only antihistamines. Naloxone stays in `opioids` because its category says so. Myristicin (nutmeg) and 2C-T-2 are reported in the literature as weak MAO inhibitors, but nothing in the data says so, and they are not in `maois`.
-2. **Cross tolerance tokens are joined, not combined.** "Cross tolerance with dopaminergic stimulants" arrives as `dopamine` and `stimulant`, and the substance becomes a member of both groups, so the app sees cross tolerance between, for example, Tyrosine and Cocaine through `dopaminergic`. For tolerance, an overestimate is not the safe direction: a user who believes their tolerance is high may take more. The app's tolerance chart should present cross tolerance as an estimate and never suggest a larger dose.
-3. **Single-member cross tolerance groups** (`deliriants`, `entactogens`, `hallucinogens`, `noradrenergic`, `tricyclic-antidepressants`) relate a substance only to itself today. They are kept so that the meaning of the token is not lost.
-4. **`other` targets and custom substances**: whether the app should match an `other` name (Lithium, Grapefruit) against a custom substance the user created.
-5. **Syrian rue and Banisteriopsis caapi** are not in the catalog because their API entries have no numbers. Whether they should enter the catalog without dose data, so that the MAOI warnings reach them, is the owner's decision (`ALLOWED_API_ONLY`).
-6. **Gaps the sources leave** (found by the review): opioids against depressants other than benzodiazepines (barbiturates, Z-drugs, Phenibut, Promethazine, Pregabalin) give no warning in either source; this slice does not invent interactions the sources do not state.
-7. **Group statements that outrank a milder specific pair**: in 43 pairs a group target gives a higher severity than the pair's own entry (for example Nitrous and Alcohol become dangerous through `depressants`). The app contract takes the highest; whether a specific statement should win is the owner's call.
-8. **Buspirone carries the aliases DMT, Dimethyltryptamine and Dmitri in the base file.** Closed: all three are removed (ADR 4, "Names"), "DMT" because it is the name of another substance and the other two through `ALIAS_REMOVALS`, and the build refuses any alias that does not name exactly one substance. No warning changed.
+The owner reviewed and approved dataset 1.0.0 on 2026-11-28 (#21, #22). Its checklist listed the tables `TOKEN_TO_GROUP`, `NAME_TO_GROUP` and `GROUPS`, the members of each interaction group and the questions below. Each is resolved by that approval, keeping the behaviour described here; a later change is a reviewed dataset pull request, never a quiet edit of a table.
+
+1. **Judgement calls in group membership**, each written in the code: βk-2C-B in `2c-x`; Desomorphine in `depressants`; Progesterone in `hormonal-birth-control`; Carisoprodol, Diazepam and Flunitrazepam as `cyp2c19-substrates`; Tianeptine as a tricyclic; αMT, PMA, PMMA, Bromo-DragonFLY and 2C-T-7 as MAOIs; MCPP, NM-2-AI, Ethylone, Mexedrone and Tramadol as serotonin releasers; Diphenhydramine and Promethazine as the only antihistamines. Naloxone stays in `opioids` because its category says so. Myristicin (nutmeg) and 2C-T-2 are not in `maois`, because nothing in the data says they inhibit MAO. **Resolved: kept as they are**, together with the broad groups (`stimulants`, `depressants`, `psychedelics`) and the empty ones (SSRIs, SNRIs, protease inhibitors, ALDH2 inhibitors, hepatotoxic drugs).
+2. **Cross tolerance tokens are joined, not combined.** "Cross tolerance with dopaminergic stimulants" arrives as `dopamine` and `stimulant`, and the substance becomes a member of both groups, so the app sees cross tolerance between, for example, Tyrosine and Cocaine through `dopaminergic`. **Resolved: kept**, with `TOKEN_TO_GROUP`. For tolerance, an overestimate is not the safe direction: a user who believes their tolerance is high may take more. The app's tolerance chart should present cross tolerance as an estimate and never suggest a larger dose.
+3. **Single-member cross tolerance groups** (`deliriants`, `entactogens`, `hallucinogens`, `noradrenergic`, `tricyclic-antidepressants`) relate a substance only to itself today. **Resolved: kept**, so that the meaning of the token is not lost.
+4. **Syrian rue and Banisteriopsis caapi** are not in the catalog because their API entries have no numbers. **Resolved: they stay out** (`ALLOWED_API_ONLY` unchanged), so no MAOI warning reaches them through the catalog.
+5. **Group statements that outrank a milder specific pair**: in 43 pairs a group target gives a higher severity than the pair's own entry (for example Nitrous and Alcohol become dangerous through `depressants`). **Resolved: the highest severity wins**, as the app contract says.
+6. **Buspirone carries the aliases DMT, Dimethyltryptamine and Dmitri in the base file.** Closed before the review: all three are removed (ADR 4, "Names"), "DMT" because it is the name of another substance and the other two through `ALIAS_REMOVALS`, and the build refuses any alias that does not name exactly one substance. No warning changed. The approval confirmed `ALIAS_REMOVALS`.
+
+## Known limitations
+
+- **Gaps the sources leave** (found by the review): no warning between any opioid and the barbiturates (Pentobarbital, Phenobarbital, Secobarbital), Zolpidem, Zopiclone, Eszopiclone, Phenibut, Promethazine or Diphenhydramine; Pregabalin warns only with Oxycodone, and Mirtazapine only with Tianeptine. This is not a question to decide but missing data: the pipeline does not invent interactions the sources do not state. Follow-up: bring the missing pairs from a cited source (the PsychonautWiki pages once they state them, or another reviewed source recorded in `NOTICE` and `DATA_LICENSES.md`) in a later dataset version, through a reviewed pull request with its diff report. Until then the app shows no warning for these pairs, and must not present the absence of a warning as a sign that a combination is safe.
+
+## Open for the app
+
+- **`other` targets and custom substances**: whether the app should match an `other` name (Lithium, Grapefruit) against a custom substance the user created. This is app behaviour, not dataset content, so the dataset review did not decide it; it belongs to `Application`.
