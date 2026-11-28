@@ -1,6 +1,6 @@
 # 9. License of the built dataset
 
-- Status: accepted (license decided by the owner on 2026-11-20; the attribution wording is confirmed in the review of the first dataset pull request)
+- Status: accepted (license decided by the owner on 2026-11-20; attribution wording decided on 2026-11-28, delegated by the owner)
 - Date: 2026-11-21
 
 ## Context
@@ -41,7 +41,15 @@ The wording is the one in ADR 7, which the build writes into the signed bytes (`
 | PsychonautWiki contributors (semantic data) | `CC-BY-4.0` | <https://psychonautwiki.org/wiki/Copyrights> |
 | PsychonautWiki Journal v11.11, Isaak Hanimann | `GPL-3.0-or-later` | <https://github.com/isaakhanimann/psychonautwiki-journal-android> |
 
-The `license` of each entry is the license of that source, not of the dataset. The owner confirms this wording in the review of the first dataset pull request; a change after that is a new dataset version, because the attribution is inside the signed bytes.
+The `license` of each entry is the license of that source, not of the dataset.
+
+**Decided on 2026-11-28 (delegated by the owner): the wording above is accepted as it is.** The reasoning:
+
+- It names every source the dataset is derived from, and each with the license under which that source is offered, which is what CC BY-SA 4.0 and CC BY 4.0 (section 3(a)(1)) and the GPL notice of the base file ask a reuser to keep.
+- The two PsychonautWiki entries point to the wiki's Copyrights page, which identifies the contributors and the terms better than any list of names this repository could keep current.
+- Keeping it unchanged keeps `dataset/substances.json` 1.0.0 as reviewed: the attribution is inside the signed bytes, so any change to it is a new dataset version.
+
+A later change of the wording is a new dataset version, through a reviewed pull request.
 
 ### The known open risk: text under CC BY-NC-SA
 
