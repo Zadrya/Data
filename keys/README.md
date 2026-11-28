@@ -2,7 +2,7 @@
 
 This directory holds the Ed25519 **public** keys that dataset signatures are accepted from, and nothing else. The pipeline reads them with `zadrya_data.signing.load_public_keys`, and the app pins the same keys in its code. The decisions behind the format are in [`docs/adr/0003-dataset-signature.md`](../docs/adr/0003-dataset-signature.md).
 
-There is no key here yet: the owner has not published the first one. Until then verification fails with "no pinned public keys", which is the intended behavior. It never passes without a key.
+The current key is `2026-11.pem` (raw form `5013bf9cf158a768356d1f12155521480a9b348e0bc055dc58e1e89fd5215c19`), pinned on 2026-11-28. The owner generated it on his own machine and sent only the public half. `tests/test_pinned_keys.py` pins the SHA-256 and the raw bytes of every file here, so adding, changing or removing a key fails the tests until that test changes in the same commit. With no `.pem` file here, verification fails with "no pinned public keys", on purpose: it never passes without a key.
 
 ## What lives here
 

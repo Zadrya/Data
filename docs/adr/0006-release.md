@@ -72,7 +72,7 @@ If release-please is ever reconsidered, the least bad form found was: tags `pipe
 ## Consequences
 
 - Before the first release the owner must: create the `release` environment with himself as required reviewer and deployments limited to `main`; add `DATASET_SIGNING_KEY` as a secret of that environment (not of the repository, so that only the `sign` job can read it); and add the public key to `keys/` through a pull request. The `release-dataset` skill lists the steps.
-- Until a key is in `keys/`, `sign` and every `verify` fail with "no pinned public keys", on purpose.
+- Without a key in `keys/`, `sign` and every `verify` fail with "no pinned public keys", on purpose. The first key, `keys/2026-11.pem`, was pinned on 2026-11-28.
 - The release tag points at the commit on `main` the workflow ran on, which holds the reviewed dataset and the keys that verified it.
 - A published release can be checked by anyone at any time with `zadrya-data verify --release <tag>`.
 - Nothing can stop someone with write access to the repository from creating a release by hand. The app does not trust a release because of where it is, only because of its signature, so such a release is rejected unless it was signed with a pinned key.
