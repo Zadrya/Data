@@ -46,7 +46,7 @@ GREEK_MU = "μ"
 MICRO_SIGN = "µ"
 
 # Base units that may replace a plain API unit, each with what its numbers measure.
-# PROPOSED: the owner confirms this list in the dataset review. A unit enters only
+# Confirmed by the owner with dataset 1.0.0 (2026-11-28); a change is reviewed. A unit enters only
 # when its numbers are known to refer to something other than what a user weighs.
 QUALIFIED_UNITS = {
     "mg THC": "milligrams of THC, not of cannabis material",
