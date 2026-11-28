@@ -460,6 +460,22 @@ def test_verify_accepts_a_release_and_says_what_it_checked(
     )
 
 
+def test_verify_ignores_a_file_it_does_not_know(
+    signer: Ed25519PrivateKey,
+    substances: Path,
+    tmp_path: Path,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    # A future manifest signature must not break a verifier that predates it (ADR 3).
+    release = _release(tmp_path, substances)
+    (release / "manifest.json.sig").write_bytes(b"not a signature this verifier reads\n")
+    capsys.readouterr()
+
+    assert main(["verify", str(release), "--keys", str(tmp_path / "keys")]) == 0
+
+    assert capsys.readouterr().out.startswith(f"{release}: accepted\n")
+
+
 def test_verify_rejects_a_dataset_changed_after_signing(
     signer: Ed25519PrivateKey,
     substances: Path,
