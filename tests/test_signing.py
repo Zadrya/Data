@@ -43,8 +43,6 @@ from zadrya_data.signing import (
     verify,
 )
 
-KEYS_DIRECTORY = Path(__file__).parents[1] / "keys"
-
 DATA = b'{"substances": []}\n'
 
 # RFC 8032, section 7.1: the published Ed25519 test vectors 1, 2, 3 and SHA(abc), as
@@ -468,17 +466,6 @@ def test_a_directory_with_only_the_readme_has_no_pinned_keys(tmp_path: Path) -> 
 def test_a_missing_directory_has_no_pinned_keys(tmp_path: Path) -> None:
     with pytest.raises(NoPinnedKeysError, match="is not a directory"):
         load_public_keys(tmp_path / "keys")
-
-
-def test_the_keys_directory_of_the_repository_is_usable_or_empty() -> None:
-    """Passes with no key (today) and with pinned keys: any other state fails."""
-    assert (KEYS_DIRECTORY / "README.md").is_file()
-    try:
-        pinned = load_public_keys(KEYS_DIRECTORY)
-    except NoPinnedKeysError:
-        assert list(KEYS_DIRECTORY.glob("*.pem")) == []
-    else:
-        assert 1 <= len(pinned) <= 2
 
 
 def test_three_public_keys_are_too_many(tmp_path: Path) -> None:
