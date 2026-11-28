@@ -23,10 +23,10 @@ from zadrya_data.normalize.report import Kind, Report
 from zadrya_data.schema import SchemaName, load_schema
 from zadrya_data.snapshot import Snapshot
 
-# API entries that are not in the base file and may enter the catalog, each with the
-# reason. Catalog membership is the owner's decision: confirmed with the approval of
-# dataset 1.0.0 (2026-11-28); a change is reviewed in a dataset pull request. Having route data is not enough: the wiki also has joke and stub
-# pages with doses.
+# API entries that are not in the base file and may enter the catalog, each with the reason. Catalog
+# membership is the owner's decision: confirmed with the approval of dataset 1.0.0 (2026-11-28); a
+# change is reviewed in a dataset pull request. Having route data is not enough: the wiki also has
+# joke and stub pages with doses.
 ALLOWED_API_ONLY = {
     "25E-NBOH": "a substance with its own wiki article, a sublingual dose and durations",
     "Blue Lotus": "a plant with its own wiki article, a smoked dose and oral durations",
