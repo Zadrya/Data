@@ -1,6 +1,6 @@
 # 6. Release of the dataset
 
-- Status: accepted, except "Release-please" below, which is pending the owner's decision.
+- Status: accepted. Release-please is dropped, decided on 2026-11-28, delegated by the owner (see "Release-please: dropped").
 - Date: 2026-11-17
 
 ## Context
@@ -53,11 +53,11 @@ No other host is contacted. The tag is checked against `dataset-vMAJOR.MINOR.PAT
 
 Every action is pinned by commit, every job has `timeout-minutes`, and `concurrency` has one group for all releases and never cancels a running one, so two releases cannot interleave.
 
-### Release-please: pending owner decision
+### Release-please: dropped
 
-**Recommendation: do not use release-please in `Data`.** It is not implemented; the owner decides, and if the recommendation is accepted the spec line about release-please in `Data` needs a change through a pull request in `Application`.
+**Decided on 2026-11-28 (delegated by the owner): release-please is not used in `Data`.** Dataset releases are cut by the manual `release.yml` workflow, behind the `release` environment and the owner's approval ("Release workflow" above). A bot that opens release pull requests would add a third-party author, which the `authorship` check rejects, and it would add nothing to that flow: the version is chosen in the reviewed dataset pull request, and the release notes are written by the workflow. A pull request in `Application` removes the release-please line for `Data` from `SPEC.md` at the same time.
 
-The reasons:
+The reasons, as weighed before the decision:
 
 1. **Authorship.** Release-please opens its release pull request as `github-actions[bot]`, with commits by the bot. Like Dependabot (`Application/docs/adr/0002-dependabot-and-authorship.md`), it fails the `authorship` check by design. Re-committing it as Sklyvan on another branch does not work as simply as for Dependabot: release-please creates the tag and the release for a merged pull request that carries its `autorelease: pending` label and title, so a re-committed copy is released only if it is labelled and titled by hand to look like the bot's, which is brittle. The other option is to amend the bot's branch as Sklyvan and merge the bot's pull request, which still leaves a pull request that Sklyvan did not open, and release-please may force-push that branch again.
 2. **Repository settings.** Release-please needs `contents: write` and `pull-requests: write`, and the setting "Allow GitHub Actions to create and approve pull requests". Pull requests opened with `GITHUB_TOKEN` do not start workflows, so its pull requests never get the required checks unless someone pushes to them.
@@ -65,9 +65,9 @@ The reasons:
 4. **"latest".** Its GitHub Releases of the pipeline would compete with dataset releases for "latest", and `releases/latest` is what `verify --release latest` (and later the app's update check) reads. Release-please cannot turn "latest" off: checked in the source of the version the pinned action bundles (`googleapis/release-please-action` v5.0.0 at `45996ed1f6d02564a971a2fa1b5860e934307cf7`, which locks `release-please` 17.6.0), its release call sends only `draft` and `prerelease` and no `make_latest`, and its configuration schema has no such option. GitHub then marks every new non-draft, non-prerelease release as latest.
 5. **Nothing to version.** The pipeline package is not published anywhere; the version users and the app see is the dataset version, and that is chosen in the reviewed dataset pull request, not derived from commit messages.
 
-What would replace it: the dataset version comes from the dataset pull request (as above); the release notes are written by the release workflow from the verified files (versions, hash, key, link to the commit) and link the dataset pull request and its diff report, which serve as the changelog; the pipeline version in `pyproject.toml` is bumped by hand in a `chore` commit when there is a reason. If a `CHANGELOG.md` is wanted, it can be generated locally from conventional commits and committed by Sklyvan.
+What replaces it: the dataset version comes from the dataset pull request (as above); the release notes are written by the release workflow from the verified files (versions, hash, key, link to the commit) and link the dataset pull request and its diff report, which serve as the changelog; the pipeline version in `pyproject.toml` is bumped by hand in a `chore` commit when there is a reason. If a `CHANGELOG.md` is wanted, it can be generated locally from conventional commits and committed by Sklyvan.
 
-If the owner prefers to keep release-please, the least bad form is: tags `pipeline-vX.Y.Z` (never `vX.Y.Z` or `dataset-v`), its pull requests amended as Sklyvan on the bot's own branch before merging (an exception to the single-author rule for pull requests, recorded in this ADR), run with `GITHUB_TOKEN` only, and `skip-github-release: true`, so that it creates no GitHub Release at all and cannot take "latest". Release-please still finds earlier versions by their tags, so a small step of the same workflow must then create the `pipeline-vX.Y.Z` tag on the merged release commit. Marking its releases as `prerelease` would also keep them out of "latest", but would label every pipeline release as a pre-release, which is false.
+If release-please is ever reconsidered, the least bad form found was: tags `pipeline-vX.Y.Z`, its pull requests amended as Sklyvan on the bot's branch (an exception to the single-author rule that would need its own ADR), run with `GITHUB_TOKEN` only, and `skip-github-release: true` so that it cannot take "latest".
 
 ## Consequences
 
